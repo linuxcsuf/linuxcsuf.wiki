@@ -1,3 +1,3 @@
 Welcome to the linuxcsuf wiki!
 
-* Learn how to [dual-boot with Windows 10](../Dual-boot-with-Windows-10)
+* Learn how to [dual-boot with Windows 10](https://github.com/linuxcsuf/linuxcsuf/wiki/Dual-boot-with-Windows-10)
