@@ -5,3 +5,4 @@ Welcome to the linuxcsuf wiki!
 * Learn the [components of a Linux distribution](https://github.com/linuxcsuf/linuxcsuf/wiki/Linux-components)
 * Learn [is my computer 64-bit](https://github.com/linuxcsuf/linuxcsuf/wiki/64-bit-computer) ?
 * Learn how to use [XMPP with Google Hangouts](https://github.com/linuxcsuf/linuxcsuf/wiki/XMPP-with-Google-Hangouts)
+* Learn how to get to grips with [Slackware](https://github.com/linuxcsuf/linuxcsuf/wiki/Slackware)
