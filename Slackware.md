@@ -190,8 +190,52 @@ the packages in the queue cannot depend on each other.
 
 ### Other repos (Alien Bob)
 
-TODO
+Alien Bob maintains his own set of buildscripts and binary packages.  Some
+useful ones:
+
+    * Libreoffice := Yes, he just saved you half a day of compiling
+    * VLC with statically linked codecs := It will play anything you throw at
+      it.  However, you must install `libdvdcss` (see next section) to be able
+      to play most commercial DVDs.
+
+<http://www.slackware.com/~alien/slackbuilds/>
 
 ## Media codecs
 
-TODO
+Background info: there are three types of codecs:
+
+* Good := They are maintained well and have no patent issues.  Slackware ships
+  with them.
+* Bad := They are maintained poorly or not at all.  Slackware *does not* ship
+  with them.
+* Ugly := They have patent issues, but are otherwise maintained well.
+  Slackware *does not* ship with them, but you may need them to be a "normal"
+  person who absorbs the same mass media culture as everyone else.
+
+You will need to compile the "ugly" (patent-inhibited) codecs if you desire to
+use them.  Here is a sample `sbopkg` queue that adds ability to play MP3,
+encode MP3, play MP4/AAC, and play ALAC among other things.  Also, `libdvdcss`
+allows you to play commercial DVDs.  Run this queue with `sbopkg -i`.
+
+    gst-libav
+    opencore-amr
+    lame
+    libdvdcss
+    libmpeg2
+    x264
+    gst-plugins-ugly
+    ffmpeg | LAME=yes OPENCORE=yes X264=yes
+
+Some things that require more research:
+
+* There is some scope overlap in the above sequence.  Notably, gst-libav does
+  at least 90% of the work.
+* Audacious will not play "ugly" codecs.  There appear to be some [additional
+  plugins](https://slackbuilds.org/result/?search=audacious) that are
+  required.
+* `xmms` also refuses to play some formats.  It also has a bunch of
+  [additional plugins](https://slackbuilds.org/result/?search=xmms).
+* There are a bunch of [legacy gst0
+  plugins](https://slackbuilds.org/result/?search=gst0) that may add codec
+  support to other applications.
+* `xine` doesn't always play "ugly" codecs
