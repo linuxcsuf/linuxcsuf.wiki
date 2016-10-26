@@ -193,10 +193,10 @@ the packages in the queue cannot depend on each other.
 Alien Bob maintains his own set of buildscripts and binary packages.  Some
 useful ones:
 
-    * Libreoffice := Yes, he just saved you half a day of compiling
-    * VLC with statically linked codecs := It will play anything you throw at
-      it.  However, you must install `libdvdcss` (see next section) to be able
-      to play most commercial DVDs.
+* Libreoffice := Yes, he just saved you half a day of compiling
+* VLC with statically linked codecs := It will play anything you throw at it.
+  However, you must install `libdvdcss` (see next section) to be able to play
+  most commercial DVDs.
 
 <http://www.slackware.com/~alien/slackbuilds/>
 
