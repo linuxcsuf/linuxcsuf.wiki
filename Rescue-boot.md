@@ -1,0 +1,92 @@
+If you are reading this, chances are that you are having a very bad day.
+Whatever has happened, I'm really sorry, and I hope you might find this
+information useful.
+
+The good news: You can almost always boot into some form of recovery
+system.
+
+What would make Linux unable to boot?
+
+- Incorrectly configured bootloader (or a missing bootloader)
+- Corrupted filesystem
+- An upgrade that went wrong (bad kernel, bad userspace utility required
+  during boot, etc.)
+- A configuration change that had completely unanticipated side-effects
+
+Other reasons you may want to do this:
+
+- You lost the root password
+- A service script went rouge and hangs the initialization process
+
+## Single user mode
+
+If the problem is post-boot, try booting in single user mode.  Single user
+mode will only let the root user log in and will shut down all services except
+for a few required core services.
+
+To boot into single user mode, append `single` to the kernel arguments.
+In Grub, this can be done by pressing `e` (for edit), navigating down to
+the `kernel` line, and appending `single` to the line.
+
+If the init system itself is corrupted, then try to append `init=/bin/sh` to
+the kernel arguments. This tells Linux to use `/bin/sh` (Bourne Shell) as the
+init system.  This gives a *very* rudimentary recovery system.
+
+A running system can also be switched to single user mode without a
+reboot.
+
+    # telinit 1
+
+Newer systems that use systemd require the following command.  Your mileage
+may vary.  (Frequently, logind hangs when returning to multi-user mode.)
+
+    # systemctl isolate rescue.target
+
+Once in single user mode, you can make whatever changes you want and
+then bring the system back up by rebooting it, or exiting the recovery
+shell.
+
+Depending on the distribution, you may need to remount read-only
+filesystems as read-write:
+
+    # mount -o remount,rw /
+
+## LiveCD with basic partitioning
+
+If the system refuses to boot, obtain a copy of
+[SystemRescueCd](http://www.sysresccd.org/).  Alternatively, use your
+distribution's live disc.
+
+After booting the live medium, you will need to mount your root partition.
+The following commands were originally from the SuSE Linux Administration
+Guide.
+
+First, mount the root partition on `/mnt`.  Your root partition may have
+a different name.
+
+    # mount /dev/sda1 /mnt
+    # ls /mnt
+
+Mount the `/dev` filesystem
+
+    # mount --bind /dev /mnt/dev
+
+Change root into the mounted filesystem.  This spawns a shell with a clean
+environment.
+
+    # chroot /mnt /bin/su -
+
+Mount some basic system-related filesystems.
+
+    # mount /proc
+    # mount /sys
+
+Mount everything in `/etc/fstab`.
+
+    # mount -a
+
+Make whatever changes you need/want.
+
+## LiveCD with LVM
+
+## LiveCD with LUKS encrypted volume
