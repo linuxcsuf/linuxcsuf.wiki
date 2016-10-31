@@ -78,17 +78,99 @@ Read `rc.sysvinit` for more info.
 Create a new init script called `rc.firewall`.  The script `rc.inet2` looks
 for `rc.firewall` and executes it if it exists.
 
-There are many ways to setup a firewall.  The simplest is probably
-`iptables-restore`.
+Create `/etc/rc.d/rc.firewall`:
 
-TODO: Add some code.
+    #!/bin/sh
+    #
+    # rc.firewall
+    #
+
+    # Load iptables
+    if [ "$1" = "start" -o "$1" = "restart" ] ; then
+            echo "$0: Starting firewall..."
+            [ -f /etc/iptables ] && iptables-restore /etc/iptables
+            [ -f /etc/ip6tables ] && ip6tables-restore /etc/ip6tables
+    elif [ "$1" = "stop" ] ; then
+            iptables -F
+            iptables -X
+            iptables -t nat -F
+            iptables -t nat -X
+            iptables -t mangle -F
+            iptables -t mangle -X
+            iptables -t raw -F
+            iptables -t raw -X
+            iptables -t security -F
+            iptables -t security -X
+            iptables -P INPUT ACCEPT
+            iptables -P FORWARD ACCEPT
+            iptables -P OUTPUT ACCEPT
+            ip6tables -F
+            ip6tables -X
+            ip6tables -t nat -F
+            ip6tables -t nat -X
+            ip6tables -t mangle -F
+            ip6tables -t mangle -X
+            ip6tables -t raw -F
+            ip6tables -t raw -X
+            ip6tables -t security -F
+            ip6tables -t security -X
+            ip6tables -P INPUT ACCEPT
+            ip6tables -P FORWARD ACCEPT
+            ip6tables -P OUTPUT ACCEPT
+    else
+            echo "$0: Unknown action \"$1\"" 1>&2
+    fi
+
+There are many ways to setup a firewall.  The simplest is probably using
+`iptables-save` and `iptables-restore`.  The idea is to setup your iptables
+rules and then save them using `iptables-save`.  The saved rules can be
+reloaded later using `iptables-restore`.
+
+The following commands will setup a simple stateful firewall that allows in
+ping and SSH.  Blocked connections are logged to the kernel ring buffer.  (Use
+`dmesg` to display kernel ring buffer.)
+
+    # Setup basics
+    iptables -P FORWARD DROP
+    iptables -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
+    iptables -A INPUT -s 127.0.0.0/8 -d 127.0.0.0/8 -i lo -j ACCEPT
+    iptables -A INPUT -p icmp -j ACCEPT
+    iptables -A INPUT -p tcp --dport 22 -j ACCEPT
+    iptables -P INPUT DROP
+
+    # Setup logging
+    iptables -N logdrop
+    iptables -A logdrop -m limit --limit 5/m --limit-burst 10 -j LOG
+    iptables -A logdrop -j DROP
+    iptables -A INPUT -j logdrop
+
+    # Save it
+    iptables-save > /etc/iptables
+
+    # Now do the same for IPv6
+    ip6tables -P FORWARD DROP
+    ip6tables -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
+    ip6tables -A INPUT -s ::1/128 -d ::1/128 -i lo -j ACCEPT
+    ip6tables -A INPUT -p icmp -j ACCEPT
+    ip6tables -A INPUT -p tcp --dport 22 -j ACCEPT
+    ip6tables -P INPUT DROP
+    ip6tables -N logdrop
+    ip6tables -A logdrop -m limit --limit 5/m --limit-burst 10 -j LOG
+    ip6tables -A logdrop -j DROP
+    ip6tables -A INPUT -j logdrop
+    ip6tables-save > /etc/ip6tables
+
+To modify the firewall rules, use the `-I` parameter of `iptables` to insert a
+new rule in a specified position.  Then, run `iptables-save` again to make the
+rule permanent.  This is in effect a dynamic firewall without any Red Hat
+voodoo (`firewalld`).
 
 ## Desktop environments
 
 Slackware supports several desktop environments.  Run `xwmconfig` to bring up
 an ncurses selection box.
 
-* KDE := KDE 4 (Patrick's favorite)
+* KDE := KDE 4 (Volkerding's favorite)
 * XFCE := Small GTK2 (soon to be GTK3) environment
 * Fluxbox
 * Blackbox
