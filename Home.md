@@ -7,3 +7,4 @@ Welcome to the linuxcsuf wiki!
 * Learn how to use [XMPP with Google Hangouts](https://github.com/linuxcsuf/linuxcsuf/wiki/XMPP-with-Google-Hangouts)
 * Learn how to get to grips with [Slackware](https://github.com/linuxcsuf/linuxcsuf/wiki/Slackware)
 * Learn how to [rescue boot](https://github.com/linuxcsuf/linuxcsuf/wiki/Rescue-boot)
+* Learn how to get started with [Vim](https://github.com/linuxcsuf/linuxcsuf/wiki/Vim-guide)
