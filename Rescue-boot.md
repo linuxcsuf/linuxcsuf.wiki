@@ -89,4 +89,47 @@ Make whatever changes you need/want.
 
 ## LiveCD with LVM
 
+Look for LVM volume groups and volumes.  Note any names of volumes in which
+you are interested.
+
+    # vgscan
+    # vgs
+    # lvs
+
+Activate the volumes.
+
+    # vgchange -ay
+
+At this point, each logical volume shows up under `/dev/mapper` in the form
+`<vgname>-<volname>`.
+
+Mount the root partition
+
+    # mount /dev/mapper/<vgname>-<volname> /mnt
+    # ls /mnt
+
+Proceed with the rescue as specified in the above section.
+
+When you are done, you can deactivate the volumes.
+
+    # vgchange -an
+
 ## LiveCD with LUKS encrypted volume
+
+Open the LUKS container.  This will ask you for the key.
+
+    # cryptsetup luksOpen /dev/sda2 rescueluks
+
+There is a device file called `/dev/mapper/rescueluks` that represents the
+unlocked LUKS container.
+
+Depending on the setup, there might be an LVM volume or a raw partition inside
+the LUKS container.  Proceed according to one of the above sections.
+
+When you are done, you can close the LUKS container.
+
+    # cryptsetup luksClose rescueluks
+
+Source: `README_CRYPT.TXT` from the Slackware 14.2 DVD.
+
+<!-- vi: set tw=78 et sw=4 ts=4 : -->
