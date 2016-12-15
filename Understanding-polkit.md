@@ -2,7 +2,7 @@ Yep!  You read that correctly.  After reading this page, you should have a
 basic understanding of how polkit achieves its voodoo magic.  Most
 importantly, you will also know where to look for more info.
 
-The definitive reference polkit is of course [man 8 polkit][man].
+The definitive reference for polkit is of course [man 8 polkit][man].
 
 ## What polkit does
 
