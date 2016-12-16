@@ -16,6 +16,7 @@ psychologically harmful things to less harmful alternatives.
 | Windows batch, Powershell | bash, sh |
 | Google Chrome | Firefox |
 | Firefox | SeaMonkey, Pale Moon |
+| HTTP | Gopher |
 | GTK | QT |
 | QT | Tk, fltk, ncurses |
 | GNOME | XFCE, Window Maker |
