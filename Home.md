@@ -12,3 +12,7 @@ Stuff you always wanted to know but couldn't find on the Internet:
 
 * [XMPP with Google Hangouts](https://github.com/linuxcsuf/linuxcsuf/wiki/XMPP-with-Google-Hangouts)
 * [Understanding polkit](https://github.com/linuxcsuf/linuxcsuf/wiki/Understanding-polkit)
+
+Humor and Miscellanea:
+
+* Learn about things considered [harmful](https://github.com/linuxcsuf/linuxcsuf/wiki/Harmful)
