@@ -28,7 +28,11 @@ Frequently, good chunks of this documentation applies to other distros.
 	  Documentation Project)
 	* [Old Slackware wiki](http://slackwiki.com/)
 
-## News sites
+## Books
+
+TODO: (Kyle has way too many books right now.)
+
+## Blogs and News sites
 
 * [DistroWatch.com](http://distrowatch.com/) := compiles release announcements
   of distributions from around the Internet.  There is also a weekly review
@@ -36,6 +40,8 @@ Frequently, good chunks of this documentation applies to other distros.
 * [Dedoimedo](http://www.dedoimedo.com/) := A place to learn a lot about a
   lot.  This blog contains many distribution reviews and other intelligent
   discourse about the general direction of Linux development.
+* [OCS-Mag](http://www.ocsmag.com/) := Closely related to Dedoimedo, another
+  great blog about Linux.
 * [LWN.net](https://lwn.net/) := a paid subscription-based news site.  There
   is a nice compilation of security advisories from the popular distros.
 
@@ -48,3 +54,9 @@ Frequently, good chunks of this documentation applies to other distros.
 
 * [Linux Voice](https://www.linuxvoice.com/category/podcasts/) (formerly
   TuxRadar)
+
+## Other advocacy
+
+* [Pepper and Carrot](http://www.peppercarrot.com/) := A fantasy webcomic
+  drawn entirely using open source software (Krita) and distributed under the
+  Creative Commons Attribution 4.0 license.
