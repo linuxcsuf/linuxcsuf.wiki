@@ -6,6 +6,7 @@ Informational guides:
 * [Is my computer 64-bit](https://github.com/linuxcsuf/linuxcsuf/wiki/64-bit-computer) ?
 * [Slackware](https://github.com/linuxcsuf/linuxcsuf/wiki/Slackware)
 * [Vim guide](https://github.com/linuxcsuf/linuxcsuf/wiki/Vim-guide)
+* [Useful resources](https://github.com/linuxcsuf/linuxcsuf/wiki/Useful-resources)
 
 HOWTOs:
 
