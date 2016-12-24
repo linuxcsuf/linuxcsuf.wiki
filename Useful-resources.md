@@ -2,9 +2,6 @@ A list of some great resources for learning more about Linux
 
 ## Documentation
 
-* [Arch Wiki](https://wiki.archlinux.org/) := Originally intended for Arch
-  Linux, but most of its articles are distro-agnostic.  It has a reputation as
-  one of the most complete Linux wikis out there.
 * `man` pages
 * `/usr/doc`
 * `/usr/share/doc`
@@ -14,6 +11,9 @@ A list of some great resources for learning more about Linux
 Your distribution often comes with some really great documentation.
 Frequently, good chunks of this documentation applies to other distros.
 
+* [Arch Wiki](https://wiki.archlinux.org/) := Originally intended for Arch
+  Linux, but most of its articles are distro-agnostic.  It has a reputation as
+  one of the most complete Linux wikis out there.
 * [RHEL](https://access.redhat.com/documentation/en/red-hat-enterprise-linux/)
   := Red Hat Enterprise Linux has very professional documentation.  This also
   applies directly to CentOS and other "clones."
