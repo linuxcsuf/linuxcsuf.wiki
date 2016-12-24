@@ -73,6 +73,10 @@ Frequently, good chunks of this documentation applies to other distros.
 
 ## Other advocacy
 
+* [cat-v.org](http://www.cat-v.org/) := Plan 9 advocacy website.  The
+  "considered harmful" section will make you think about why things are (and
+  are not) designed certain ways.  The docs section contains quite a bit of
+  Unix history.
 * [Pepper and Carrot](http://www.peppercarrot.com/) := A fantasy webcomic
   drawn entirely using open source software (Krita) and distributed under the
   Creative Commons Attribution 4.0 license.
