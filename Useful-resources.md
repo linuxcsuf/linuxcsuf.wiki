@@ -30,7 +30,23 @@ Frequently, good chunks of this documentation applies to other distros.
 
 ## Books
 
-TODO: (Kyle has way too many books right now.)
+* Kernighan, Pike. *The Unix Programming Environment*
+	* Read this for the philosophy behind Unix.  Copies may be hard to
+	  find, so pick one up if you ever see e.g. a university throwing it
+	  out.
+* Powers, Peek, O'Reilly, &amp; Loukides. *Unix Power Tools*
+	* Lots of practical information is in this one, particularly guides on
+	  how to use most of the Unix tools.  This was part of the "Humble
+	  Unix book bundle" of 2016.
+* Eric Raymond. *The Art of Unix Programming*
+	* This one covers some history, some philosophy, and some programming.
+* Eric Raymond. *The Cathedral and the Bazaar*
+	* At the time it was published, it was hailed as a prophecy for the
+	  success of Linux.  If it is a prophecy, it has yet to be fully
+	  realized.  However, it is an interesting dive into history and the
+	  open source mindset.
+* Siever, Figgens, &amp; Love. *Linux in a Nutshell* (O'Reilly Media)
+	* Good all-around reference.
 
 ## Blogs and News sites
 
