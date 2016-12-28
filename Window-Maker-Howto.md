@@ -16,6 +16,8 @@ Coincidentally, NeXTSTEP preceded Mac OS X, so many of Window Maker's design
 elements are also in Mac OS X.  The big difference is that Window Maker is
 released under GPL and looks far more 90s-like.
 
+[Screenshot](img/landru-2016-12-25.png)
+
 ## Platform
 
 I have Window Maker running on Slackware64 14.2.  Window Maker is installed as
