@@ -13,6 +13,8 @@ HOWTOs:
 * Learn how to [dual-boot with Windows 10](https://github.com/linuxcsuf/linuxcsuf/wiki/Dual-boot-with-Windows-10)
 * Learn how to [run Linux in a virtual machine](https://github.com/linuxcsuf/linuxcsuf/wiki/Set-up-a-virtual-machine)
 * Learn how to [rescue boot](https://github.com/linuxcsuf/linuxcsuf/wiki/Rescue-boot)
+* Learn how to setup your desktop
+	* [Kyle's adventure with Slackware and Window Maker](https://github.com/linuxcsuf/linuxcsuf/wiki/Window-Maker-Howto)
 
 Stuff you always wanted to know but couldn't find on the Internet:
 
