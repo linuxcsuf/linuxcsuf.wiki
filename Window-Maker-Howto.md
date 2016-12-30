@@ -143,7 +143,10 @@ Run it now.  This will create a GNUstep directory with Window Maker
 configuration files.
 
 Now, let's a create a simple script that runs on every initialization and
-reinitialization of Xorg.  Call it `~/.xautorun` and make it executable.
+reinitialization of Xorg.  Call it [~/.xautorun][xautorun] and make it
+executable.
+
+[xautorun]: https://github.com/KlipperKyle/dotfiles/blob/master/xautorun
 
 	#!/bin/sh
 	#
@@ -186,7 +189,9 @@ admin now.")
 Let's set this up to run on every startup and restart of Window Maker.
 (Window Maker will restart automatically e.g. if you change the monitor
 configuration, or if you tell it to yourself.)  Put the following in
-`~/GNUstep/Library/WindowMaker/autostart`.
+[~/GNUstep/Library/WindowMaker/autostart][wmaker_autostart].
+
+[wmaker_autostart]: https://github.com/KlipperKyle/dotfiles/blob/master/GNUstep/Library/WindowMaker/autostart
 
 	#!/bin/sh
 	#
@@ -233,7 +238,9 @@ For more information, please refer to the
 There are no menu options for power management (e.g. suspend, poweroff).  But
 that's no problem.  We have ConsoleKit.  ConsoleKit exposes an API via DBUS
 that gives us access to power management functionality.  Install the following
-helper script into `~/bin/slacklock`.
+helper script into [~/bin/slacklock][slacklock].
+
+[slacklock]: https://github.com/KlipperKyle/dotfiles/blob/master/bin/slacklock
 
 	#!/bin/bash
 	#
@@ -335,6 +342,10 @@ menu (see next section).
 The root menu is the menu that is displayed when right-clicking on the
 desktop.  The root menu can be customized through WPrefs or by modifying
 `~/GNUstep/Defaults/WMRootMenu`.
+
+Feel free to consult [my WMRootMenu][WMRootMenu].
+
+[WMRootMenu]: https://github.com/KlipperKyle/dotfiles/blob/master/GNUstep/Defaults/WMRootMenu
 
 Tip:  I recommend backing up `WMRootMenu` to `WMRootMenu.orig` before making
 these modifications.
