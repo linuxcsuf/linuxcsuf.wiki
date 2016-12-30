@@ -6,6 +6,7 @@ Informational guides:
 * [Is my computer 64-bit](https://github.com/linuxcsuf/linuxcsuf/wiki/64-bit-computer) ?
 * [Vim guide](https://github.com/linuxcsuf/linuxcsuf/wiki/Vim-guide)
 * [Pointing devices](https://github.com/linuxcsuf/linuxcsuf/wiki/Pointing-devices)
+* [GNU Screen](https://github.com/linuxcsuf/linuxcsuf/wiki/GNU-Screen)
 * [Slackware](https://github.com/linuxcsuf/linuxcsuf/wiki/Slackware)
 * [Useful resources](https://github.com/linuxcsuf/linuxcsuf/wiki/Useful-resources)
 
