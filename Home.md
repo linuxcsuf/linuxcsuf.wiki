@@ -2,7 +2,7 @@ Welcome to the linuxcsuf wiki!
 
 Informational guides:
 
-* [Components of a Linux distribution](https://github.com/linuxcsuf/linuxcsuf/wiki/Linux-components)
+* [Linux distro components](https://github.com/linuxcsuf/linuxcsuf/wiki/Linux-distro-components)
 * [GNU Screen](https://github.com/linuxcsuf/linuxcsuf/wiki/GNU-Screen)
 * [Pointing devices](https://github.com/linuxcsuf/linuxcsuf/wiki/Pointing-devices)
 * [Slackware](https://github.com/linuxcsuf/linuxcsuf/wiki/Slackware)
