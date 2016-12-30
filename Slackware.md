@@ -282,7 +282,38 @@ useful ones:
 
 <http://www.slackware.com/~alien/slackbuilds/>
 
-## Media codecs
+## Some snags
+
+No distro is perfect.  Slackware simply sucks less.
+
+### ISO-8859-1 is default (instead of UTF-8)
+
+The problem is that a few (old) programs don't work nicely with UTF-8.
+However, it is possible to enable UTF-8 everywhere.
+
+Step 1: Modify `/etc/profile.d/lang.sh` and `/etc/profile.d/lang.csh`.
+
+`lang.sh` should contain
+
+	export LANG=en_US.utf8
+	export LC_COLLATE=C.utf8
+
+`lang.csh` should contain
+
+	setenv LANG en_US.utf8
+	setenv LC_COLLATE C.utf8
+
+Step 2: Modify the boot parameters in `/etc/lilo.conf` so that the UTF-8 tty
+is enabled.
+
+	# Append any additional kernel parameters:
+	append="vt.default_utf8=1"
+
+Step 3: Make the changes apply.  Logging out/in should do in a pinch.
+However, a full reboot is eventually required to make the changes apply
+everywhere.
+
+### Media codecs
 
 Background info: there are three types of codecs:
 
