@@ -3,20 +3,19 @@ Welcome to the linuxcsuf wiki!
 Informational guides:
 
 * [Components of a Linux distribution](https://github.com/linuxcsuf/linuxcsuf/wiki/Linux-components)
-* [Is my computer 64-bit](https://github.com/linuxcsuf/linuxcsuf/wiki/64-bit-computer) ?
-* [Vim guide](https://github.com/linuxcsuf/linuxcsuf/wiki/Vim-guide)
-* [Pointing devices](https://github.com/linuxcsuf/linuxcsuf/wiki/Pointing-devices)
 * [GNU Screen](https://github.com/linuxcsuf/linuxcsuf/wiki/GNU-Screen)
+* [Pointing devices](https://github.com/linuxcsuf/linuxcsuf/wiki/Pointing-devices)
 * [Slackware](https://github.com/linuxcsuf/linuxcsuf/wiki/Slackware)
 * [Useful resources](https://github.com/linuxcsuf/linuxcsuf/wiki/Useful-resources)
+* [Vim guide](https://github.com/linuxcsuf/linuxcsuf/wiki/Vim-guide)
 
 HOWTOs:
 
-* Learn how to [dual-boot with Windows 10](https://github.com/linuxcsuf/linuxcsuf/wiki/Dual-boot-with-Windows-10)
-* Learn how to [run Linux in a virtual machine](https://github.com/linuxcsuf/linuxcsuf/wiki/Set-up-a-virtual-machine)
-* Learn how to [rescue boot](https://github.com/linuxcsuf/linuxcsuf/wiki/Rescue-boot)
-* Learn how to setup your desktop
-	* [Kyle's adventure with Slackware and Window Maker](https://github.com/linuxcsuf/linuxcsuf/wiki/Window-Maker-Howto)
+* How to determine whether you have a [64 bit computer](https://github.com/linuxcsuf/linuxcsuf/wiki/64-bit-computer)
+* How to [Dual-boot with Windows 10](https://github.com/linuxcsuf/linuxcsuf/wiki/Dual-boot-with-Windows-10)
+* How to [Set up a virtual machine](https://github.com/linuxcsuf/linuxcsuf/wiki/Set-up-a-virtual-machine) for experimenting with Linux
+* How to [Rescue boot](https://github.com/linuxcsuf/linuxcsuf/wiki/Rescue-boot)
+* Kyle's [Window Maker Howto](https://github.com/linuxcsuf/linuxcsuf/wiki/Window-Maker-Howto)
 
 Stuff you always wanted to know but couldn't find on the Internet:
 
@@ -25,4 +24,4 @@ Stuff you always wanted to know but couldn't find on the Internet:
 
 Humor and Miscellanea:
 
-* Learn about things considered [harmful](https://github.com/linuxcsuf/linuxcsuf/wiki/Harmful)
+* Learn about things considered [Harmful](https://github.com/linuxcsuf/linuxcsuf/wiki/Harmful)
