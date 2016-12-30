@@ -7,22 +7,34 @@ A proper distribution (Live-only distros not included) includes
 * (optionally) one or more pre-configured [Desktop Environments](http://en.wikipedia.org/wiki/Desktop_environment)
 
 ## Distros
-* **Major base distros**: 
-    * ArchLinux
+* **Major base distros and derivatives**: 
+    * Arch Linux
+        * Manjaro
     * Debian
+        * Ubuntu
+        * Knoppix
     * Fedora
+        * Red Hat Enterprise (commercial)
+        * CentOS (free rebuild of Red Hat Enterprise)
     * Gentoo
     * openSUSE
+        * SuSE Linux Enterprise (commercial)
     * Slackware
-* **Core package managers**: 
-    * apt-get (Debian-based)
-    * emerge (Gentoo-based)
-    * pacman (Arch-based)
-    * yum/dnf (Fedora/Redhat-based)
-    * zypper (SUSE-based)
 
 ## Package philosophy
 The Linux package paradigm is unlike those you may be familiar with: downloading software from random websites (Windows) or from "App Stores" (Mobile). All the components of the OS are individually packaged and dependent on other packages. Binary packages are uploaded to a central location and mirrored to participating trusted servers. Source packages are compiled and packaged locally from a provided text file "recipe" and downloaded source code.
+
+## Package manager overview
+
+| Tool set | Used in | Notes |
+| -------- | ------- | ----- |
+| apt-get | Debian family | Provides many features to handle dependency resolution. |
+| emerge | Gentoo family | Compiles everything from source based on a set of configurable flags called USE flags |
+| pacman | Arch Linux family | Very fast.  It has a nice shell-based build system. |
+| pkgtools | Slackware family | Consists of shell scripts (installpkg, upgradepkg, removepkg) that use tar to extract software.  There is no dependency resolution. |
+| yum | Red Hat Enterprise and clones | Python wrapper around rpm that can download packages from remote repos |
+| dnf | Fedora | A rewrite of yum that is supposedly faster |
+
 
 ## Key points
 Things to look for while [distro hopping](http://www.reddit.com/r/DistroHopping): 
@@ -61,18 +73,22 @@ These Desktop Environments (DEs) often bundle together a [Window Manager](http:/
     * [XFCE](http://www.xfce.org)
 
 * **Common Window Managers**:
-    * [Awesome](http://awesome.naquadah.org)
-    * [Compiz](https://en.wikipedia.org/wiki/Compiz) with or without Emerald
-    * [Fluxbox](http://www.fluxbox.org)
-    * [FLWM](http://flwm.sourceforge.net)
-    * [i3](http://i3wm.org/)
-    * [JWM](http://joewing.net/projects/jwm)
-    * Marco (MATE)
-    * Metacity (GNOME2)
-    * Muffin (Cinnamon)
-    * Mutter (GNOME3)
-    * [OpenBox](http://openbox.org)
-    * Plasma (KDE)
+    * Standalone
+        * [Awesome](http://awesome.naquadah.org)
+        * [Compiz](https://en.wikipedia.org/wiki/Compiz) with or without Emerald
+        * [dwm](http://dwm.suckless.org/)
+        * [Fluxbox](http://www.fluxbox.org)
+        * [FLWM](http://flwm.sourceforge.net)
+        * [i3](http://i3wm.org/)
+        * [OpenBox](http://openbox.org)
+        * [JWM](http://joewing.net/projects/jwm)
+        * [Window Maker](http://windowmaker.org/)
+    * Part of a Desktop Environment
+        * Marco (MATE)
+        * Metacity (GNOME2)
+        * Muffin (Cinnamon)
+        * Mutter (GNOME3)
+        * Plasma, Kwin (KDE)
 
 * **Major GUI toolkits**: 
     * GTK2
@@ -81,10 +97,12 @@ These Desktop Environments (DEs) often bundle together a [Window Manager](http:/
     * [QT](https://qt-project.org) (QT5)
     * [TK](http://www.tcl.tk)
     * [wxWidgets](https://www.wxwidgets.org)
+    * [FLTK](http://www.fltk.org/)
     * Java [AWT](https://en.wikipedia.org/wiki/Abstract_Window_Toolkit)
     * Java [SWING](https://en.wikipedia.org/wiki/Swing_%28Java%29)
     * Java [SWT](http://www.eclipse.org/swt/)
     * [Mono](http://www.mono-project.com)
+    * Motif
 
 * **Popular Display Managers**: 
     * [GDM](https://en.wikipedia.org/wiki/GNOME_Display_Manager) (Gnome)
