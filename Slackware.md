@@ -288,20 +288,23 @@ No distro is perfect.  Slackware simply sucks less.
 
 ### ISO-8859-1 is default (instead of UTF-8)
 
-The problem is that a few (old) programs don't work nicely with UTF-8.
-However, it is possible to enable UTF-8 everywhere.
+The problem is that a [few (old) programs don't work nicely with
+UTF-8][utf8_shell].  However, it is possible to enable UTF-8 everywhere.
 
-Step 1: Modify `/etc/profile.d/lang.sh` and `/etc/profile.d/lang.csh`.
+[utf8_shell]: http://www.linuxquestions.org/questions/slackware-14/slackware-and-utf8-shell-4175533901/
+
+Step 1: Modify `/etc/profile.d/lang.sh` and `/etc/profile.d/lang.csh`.  This
+is a matter of commenting/uncommenting.
 
 `lang.sh` should contain
 
-	export LANG=en_US.utf8
-	export LC_COLLATE=C.utf8
+	export LANG=en_US.UTF-8
+	export LC_COLLATE=C
 
 `lang.csh` should contain
 
-	setenv LANG en_US.utf8
-	setenv LC_COLLATE C.utf8
+	setenv LANG en_US.UTF-8
+	setenv LC_COLLATE C
 
 Step 2: Modify the boot parameters in `/etc/lilo.conf` so that the UTF-8 tty
 is enabled.
@@ -312,6 +315,12 @@ is enabled.
 Step 3: Make the changes apply.  Logging out/in should do in a pinch.
 However, a full reboot is eventually required to make the changes apply
 everywhere.
+
+Note: In the next version of Slackware (after 14.2), [UTF-8 will be enabled by
+default][utf8_default].  I verified this myself on 2016-12-30 by downloading
+the `etc-14.2-x86_64-8.txz` package from `slackware-current`.
+
+[utf8_default]: https://slackblogs.blogspot.com/2016/07/next-slackware-will-use-utf-8-by-default.html
 
 ### Media codecs
 
