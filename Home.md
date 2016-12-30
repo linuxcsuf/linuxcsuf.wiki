@@ -2,8 +2,8 @@ Welcome to the linuxcsuf wiki!
 
 Informational guides:
 
-* [Linux distro components](https://github.com/linuxcsuf/linuxcsuf/wiki/Linux-distro-components)
 * [GNU Screen](https://github.com/linuxcsuf/linuxcsuf/wiki/GNU-Screen)
+* [Linux distro components](https://github.com/linuxcsuf/linuxcsuf/wiki/Linux-distro-components)
 * [Pointing devices](https://github.com/linuxcsuf/linuxcsuf/wiki/Pointing-devices)
 * [Slackware](https://github.com/linuxcsuf/linuxcsuf/wiki/Slackware)
 * [Useful resources](https://github.com/linuxcsuf/linuxcsuf/wiki/Useful-resources)
