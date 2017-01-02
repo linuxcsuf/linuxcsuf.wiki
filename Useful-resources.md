@@ -5,6 +5,8 @@ A list of some great resources for learning more about Linux
 * `man` pages
 * `/usr/doc`
 * `/usr/share/doc`
+* [InstallGentoo Wiki](https://wiki.installgentoo.com/) := Lots of information
+  and advice, especially for new users getting started with Linux.
 
 ## Distro-specific documentation
 
