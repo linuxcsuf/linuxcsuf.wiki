@@ -2,6 +2,7 @@ Welcome to the linuxcsuf wiki!
 
 Informational guides:
 
+* [Chromium](https://github.com/linuxcsuf/linuxcsuf/wiki/Chromium)
 * [GNU Screen](https://github.com/linuxcsuf/linuxcsuf/wiki/GNU-Screen)
 * [Linux distro components](https://github.com/linuxcsuf/linuxcsuf/wiki/Linux-distro-components)
 * [Pointing devices](https://github.com/linuxcsuf/linuxcsuf/wiki/Pointing-devices)
