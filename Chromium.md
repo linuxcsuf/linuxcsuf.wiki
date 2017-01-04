@@ -47,7 +47,7 @@ Each browser has a default User Data directory (the directory that holds your se
 - macOS
   - Chromium: `~/Library/Application Support/Chromium` 
   - Google Chrome: `~/Library/Application Support/Google/Chrome` 
-  - Google Chrome Canary: `~/Library/Application Support/Google/Chrome SxS` 
+  - Google Chrome Canary: `~/Library/Application Support/Google/Chrome Canary` (previously `Chrome SxS`)
   - Vivaldi: `~/Library/Application Support/Vivaldi` 
 - Windows
   - Chromium: `%LocalAppData%\Chromium\User Data` 
