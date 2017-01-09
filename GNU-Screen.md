@@ -19,7 +19,9 @@ To create a new session:
 	$ screen
 	$ screen -S kyle        # Create a new session named "kyle"
 
-To detach a session, press `Ctrl-A` followed by `d`.
+To detach a session, press `[Ctrl]`+`[A]` followed by `[D]`. 
+
+**Note:** to keep the process running, you must detach before exiting/disconnecting `ssh`.
 
 To list all sessions:
 
@@ -37,8 +39,27 @@ To reattach a named session:
 	                        # session if necessary. This is the
 	                        # preferred method.
 
-	$ screen -x kyle        # Attach the screen, but do not detach the
+	$ screen -x kyle        # Attach (resume) the screen, but do not detach the
 	                        # screen from anywhere else
+
+To enable logging:
+
+	$ screen -L               # appends to log file `~/.screenlog.0`
+	$ less -r ~/.screenlog.0  # view contents of the log file
+
+Complete example: 
+
+`$ screen [options] [session name] [command(s)]`
+
+* `-d` starts a screen session and immediately detaches from it 
+* `-m` forces creating a new session 
+* `-S` lets you give the session a name 
+* `-L` enables logging to `~/.screenlog.0`
+
+Becomes:
+
+`$ screen -dmSL workstuff myscript.sh`
+
 
 While inside a screen session, running `screen` will run a command in a new
 window in the same session. For instance, to run `top` in a new window:
@@ -80,5 +101,7 @@ TODO (Will a brave soul please step up?)
 ## See Also
 
 * ["GNU Screen" on Arch Wiki][ArchWiki]
+* `tmux`
+* `wemux`
 
 [ArchWiki]: https://wiki.archlinux.org/index.php/GNU_Screen
