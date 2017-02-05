@@ -82,7 +82,7 @@ You can see which plugins are installed by navigating to `chrome://plugins`. The
 
 **Update:** Starting in Chrome 57, the `chrome://plugins` page is disabled, and [all plugins are enabled with no option to disable them](https://bugs.chromium.org/p/chromium/issues/detail?id=686430). It is still possible to manage Flash and the PDF viewer in the content settings page (`chrome://settings/content`).
 
-It’s important to note that all of the "classic" browser plugins, including Flash, Java, and Silverlight, are being phased out for security reasons. Unfortunately, if you absolutely need such plugins for a legacy web application, the best options are Internet Explorer (for ActiveX plugins) and SeaMonkey\* (for NPAPI plugins). Be sure to use those browsers only for sites that require the given plugins.
+It's important to note that all of the "classic" browser plugins, including Flash, Java, and Silverlight, are being phased out for security reasons. Unfortunately, if you absolutely need such plugins for a legacy web application, the best options are Internet Explorer (for ActiveX plugins) and SeaMonkey\* (for NPAPI plugins). Be sure to use those browsers only for sites that require the given plugins.
 
 &nbsp;
 
