@@ -39,7 +39,7 @@ Alternatively, and for older BIOS-based PCs, there is a button combination to ho
 
 ## Download a hypervisor and distro
 
-There are several free and paid software packages for virtualization, but [Oracle VM VirtualBox](https://www.virtualbox.org/) is recommended as it is free, (mostly) open-source, and cross-platform. Follow the instructions to download and install VirtualBox for your host OS.
+There are several free and paid software packages for virtualization, but [Oracle VM VirtualBox](https://www.virtualbox.org/) is recommended as it is free, (mostly) open-source, and cross-platform. Follow the instructions to download and install VirtualBox for your host OS. If you are using a Professional version of Windows and want to run a 64-bit VM in VirtualBox, [make sure Hyper-V is **disabled**](http://www.howtogeek.com/76532/how-to-install-or-enable-hyper-v-virtualization-in-windows-8/).
 
 If you don't already have a Linux distribution downloaded, this is a good time to do so. A list of popular distros can be found [here](http://distrowatch.com/). Make sure the file you download is a .iso file.
 
