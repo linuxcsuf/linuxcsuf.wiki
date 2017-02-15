@@ -102,3 +102,6 @@ When setting a static IP, you may need to manually add routing rules. For exampl
 # More information
 
 SystemRescueCd has a very comprehensive [networking guide](http://www.system-rescue-cd.org/Sysresccd-Guide-EN-Networking).
+
+TODO:
+* add `ip` commands (`ifconfig` is deprecated)
