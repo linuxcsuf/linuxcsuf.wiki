@@ -5,6 +5,7 @@ Informational guides:
 * [Chromium](https://github.com/linuxcsuf/linuxcsuf/wiki/Chromium)
 * [GNU Screen](https://github.com/linuxcsuf/linuxcsuf/wiki/GNU-Screen)
 * [Linux distro components](https://github.com/linuxcsuf/linuxcsuf/wiki/Linux-distro-components)
+* [Manual network setup on Linux](https://github.com/linuxcsuf/linuxcsuf/wiki/Manual-network-setup-on-Linux)
 * [Pointing devices](https://github.com/linuxcsuf/linuxcsuf/wiki/Pointing-devices)
 * [Slackware](https://github.com/linuxcsuf/linuxcsuf/wiki/Slackware)
 * [Useful resources](https://github.com/linuxcsuf/linuxcsuf/wiki/Useful-resources)
