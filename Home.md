@@ -3,6 +3,7 @@ Welcome to the linuxcsuf wiki!
 Informational guides:
 
 * [Chromium](https://github.com/linuxcsuf/linuxcsuf/wiki/Chromium)
+* Comparison of distros
 * [GNU Screen](https://github.com/linuxcsuf/linuxcsuf/wiki/GNU-Screen)
 * [Linux distro components](https://github.com/linuxcsuf/linuxcsuf/wiki/Linux-distro-components)
 * [Manual network setup on Linux](https://github.com/linuxcsuf/linuxcsuf/wiki/Manual-network-setup-on-Linux)
@@ -18,6 +19,12 @@ HOWTOs:
 * How to [Set up a virtual machine](https://github.com/linuxcsuf/linuxcsuf/wiki/Set-up-a-virtual-machine) for experimenting with Linux
 * How to [Rescue boot](https://github.com/linuxcsuf/linuxcsuf/wiki/Rescue-boot)
 * Kyle's [Window Maker Howto](https://github.com/linuxcsuf/linuxcsuf/wiki/Window-Maker-Howto)
+
+Computing basics series:
+
+* What is an operating system?
+* [Networking basics](https://github.com/linuxcsuf/linuxcsuf/wiki/Networking-basics)
+* Password basics
 
 Stuff you always wanted to know but couldn't find on the Internet:
 
