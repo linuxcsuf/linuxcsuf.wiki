@@ -3,7 +3,7 @@ Welcome to the linuxcsuf wiki!
 Informational guides:
 
 * [Chromium](https://github.com/linuxcsuf/linuxcsuf/wiki/Chromium)
-* Comparison of distros
+* [Comparison of distros](https://github.com/linuxcsuf/linuxcsuf/wiki/Comparison-of-distros)
 * [GNU Screen](https://github.com/linuxcsuf/linuxcsuf/wiki/GNU-Screen)
 * [Linux distro components](https://github.com/linuxcsuf/linuxcsuf/wiki/Linux-distro-components)
 * [Manual network setup on Linux](https://github.com/linuxcsuf/linuxcsuf/wiki/Manual-network-setup-on-Linux)
