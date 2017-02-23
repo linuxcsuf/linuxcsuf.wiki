@@ -18,6 +18,7 @@ HOWTOs:
 * How to [Dual-boot with Windows 10](https://github.com/linuxcsuf/linuxcsuf/wiki/Dual-boot-with-Windows-10)
 * How to [Set up a virtual machine](https://github.com/linuxcsuf/linuxcsuf/wiki/Set-up-a-virtual-machine) for experimenting with Linux
 * How to [Rescue boot](https://github.com/linuxcsuf/linuxcsuf/wiki/Rescue-boot)
+* How to set up the [ZNC](https://github.com/linuxcsuf/linuxcsuf/wiki/ZNC) bouncer for IRC
 * Kyle's [Window Maker Howto](https://github.com/linuxcsuf/linuxcsuf/wiki/Window-Maker-Howto)
 
 Computing basics series:
