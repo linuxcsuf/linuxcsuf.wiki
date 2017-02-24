@@ -35,3 +35,4 @@ Stuff you always wanted to know but couldn't find on the Internet:
 Humor and Miscellanea:
 
 * Learn about things considered [Harmful](https://github.com/linuxcsuf/linuxcsuf/wiki/Harmful)
+* Why [Visual Studio](https://github.com/linuxcsuf/linuxcsuf/wiki/Visual-Studio) sucks.
