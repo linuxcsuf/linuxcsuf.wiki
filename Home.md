@@ -25,7 +25,7 @@ Computing basics series:
 
 * [What is an operating system?](https://github.com/linuxcsuf/linuxcsuf/wiki/What-is-an-os)
 * [Networking basics](https://github.com/linuxcsuf/linuxcsuf/wiki/Networking-basics)
-* Password basics
+* [Password basics](https://github.com/linuxcsuf/linuxcsuf/wiki/Password-basics)
 
 Stuff you always wanted to know but couldn't find on the Internet:
 
