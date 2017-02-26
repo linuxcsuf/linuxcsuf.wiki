@@ -23,7 +23,7 @@ HOWTOs:
 
 Computing basics series:
 
-* What is an operating system?
+* [What is an operating system?](https://github.com/linuxcsuf/linuxcsuf/wiki/What-is-an-os)
 * [Networking basics](https://github.com/linuxcsuf/linuxcsuf/wiki/Networking-basics)
 * Password basics
 
