@@ -48,7 +48,7 @@ A good FOSS password manager is [KeePassX](https://www.keepassx.org), which is b
 
 It is widely recommended to change your password for a given site as soon as possible *following news of a breach* and/or *following a compromise of your computer or account*. In addition, if you happen to use the old password anywhere else, you should change your password on those sites as well, and start using unique passwords.
 
-It's also quite common for employers, academic institutions, and government sites to require changing a password every *N* months (where *N* is a small number). While these policies are annoying, it is very important to obey them, if for no other reason than to avoid discipline from the IT department.
+It's also quite common for employers, [academic institutions](img/it_announcement_mandatory_password_change.png), and government sites to require changing a password every *N* months (where *N* is a small number). While these policies are annoying, it is very important to obey them, if for no other reason than to avoid discipline from the IT department.
 
 Outside of these scenarios, it's unlikely that you will need to change your passwords on a regular basis. However, it's worthwhile to upgrade from a weak password to a stronger password.
 
