@@ -121,6 +121,7 @@ Under the **Networks** section in the user settings, click the "Add" link to add
     - **Server encoding**: Typically you want UTF-8, but you can customize this if you're dealing with a strange network.
 - **Channels**: Lists the channels you have added (more information in the next section). If you're just adding a new network, you can't do anything here yet.
 - **Modules**: Lists available modules and allows you to enable or disable them. There are a couple of modules I use:
+    - **keepnick**: This module automatically assigns you your primary nick when it becomes available. This is useful when network conditions cause ZNC to disconnect and quickly reconnect with your alt nick.
     - **sasl**: This module authenticates your ZNC user to NickServ (more information in a later section).
     - **stickychan**: This module prevents you from inadvertently leaving a channel. This is necessary if you use the Pidgin client, because Pidgin tries to `/part` channels before quitting.
 
