@@ -42,9 +42,9 @@ A good FOSS password manager is [KeePassX](https://www.keepassx.org), which is b
 
 The passwords you store in the password manager are essential pieces of information for ensuring timely access to your accounts and other data. Thus, you should regularly make backup copies of the encrypted database in order to protect it against a catastrophic failure.
 
-"Failure" could result from an error in the password manager itself, a mistyped command, other software on your computer (including malware), or a failure of your computer's hardware.
+"Failure" could result from an error in the password manager itself, a mistyped command, other software on your computer (including malware), or a failure of your computer's hardware. Either way, a "failure" could leave the encrypted data irretrievable.
 
-If you already keep regular backups of your other files, add your password manager's database to the backup routine. If you aren't backing up your files yet, you should start doing so as soon as possible.
+If you already keep regular backups of your other files, add your password manager's database to your backup routine. If you aren't backing up your files yet, you should start doing so as soon as possible.
 
 # When to change your password
 
