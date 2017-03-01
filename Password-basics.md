@@ -30,12 +30,6 @@ Some people try to be clever by using a random base password and appending the n
 
 Therefore, it's best to use totally unique passwords for each site, and **it's OK to write them all down**.
 
-## Security questions
-
-Even if you have a strong and memorable password, many sites use "security questions" to allow users to reset their password if it is forgotten. These questions are often based on personal information, such as "What was the model of your first car?" or "What is your mother's maiden name?". Assuming you answer these questions honestly, they might have been secure two decades ago. But today, it's trivial to use social media to find out this information. (Even if you aren't on Facebook, your friends and family probably are.)
-
-Generally, you shouldn't depend on using "security questions" to access your account. Treat them like a secondary password and give random, difficult-to-guess answers.
-
 # Password management software
 
 It can be very difficult to remember dozens of unique, strong passwords, but it's also dangerous to use the same password on multiple accounts. A **password manager** solves this dilemma; it keeps track of all your accounts and passwords for you.
@@ -44,6 +38,14 @@ In addition, it protects this information by storing it in an encrypted database
 
 A good FOSS password manager is [KeePassX](https://www.keepassx.org), which is based on the Windows application [KeePass](http://keepass.info). There are also several online password management services, which have the advantage of easily synchronizing with all your devices but usually require a paid subscription to do so.
 
+## Keep backups
+
+The passwords you store in the password manager are essential pieces of information for ensuring timely access to your accounts and other data. Thus, you should regularly make backup copies of the encrypted database in order to protect it against a catastrophic failure.
+
+"Failure" could result from an error in the password manager itself, a mistyped command, other software on your computer (including malware), or a failure of your computer's hardware.
+
+If you already keep regular backups of your other files, add your password manager's database to the backup routine. If you aren't backing up your files yet, you should start doing so as soon as possible.
+
 # When to change your password
 
 It is widely recommended to change your password for a given site as soon as possible *following news of a breach* and/or *following a compromise of your computer or account*. In addition, if you happen to use the old password anywhere else, you should change your password on those sites as well, and start using unique passwords.
@@ -51,6 +53,14 @@ It is widely recommended to change your password for a given site as soon as pos
 It's also quite common for employers, [academic institutions](img/it_announcement_mandatory_password_change.png), and government sites to require changing a password every *N* months (where *N* is a small number). While these policies are annoying, it is very important to obey them, if for no other reason than to avoid discipline from the IT department.
 
 Outside of these scenarios, it's unlikely that you will need to change your passwords on a regular basis. However, it's worthwhile to upgrade from a weak password to a stronger password.
+
+# Security questions
+
+Many sites use "security questions" to allow users to reset their password if it is forgotten. These questions are often based on personal information, such as "What was the model of your first car?" or "What is your mother's maiden name?".
+
+Decades ago, these questions may have been obscure enough to prevent anyone other than close family and friends from guessing correctly (assuming your answers are honest). However, the rise of social media has led to a lot of people posting their personal information, making it available to the public. Thus, it's often trivial for an attacker to find out the answers to "security questions" and gain unauthorized access to your account. (Even if you avoid social media platforms such as Facebook, your friends and family probably use them, so it's difficult to mitigate this risk.)
+
+To make this sort of attack more difficult, you may want to treat "security questions" like a secondary password. Give random, difficult-to-guess answers, write them down or print them out, and keep them in a safe place. (Since "security questions" are meant as a recovery mechanism, you should avoid storing them in your password manager alone.)
 
 # Two-factor authentication
 
@@ -78,3 +88,15 @@ Confusingly, Apple has two *different* two-factor authentication systems. The or
 ## Steam
 
 Valve eschews the standards used by many websites and authenticator apps, opting instead to implement two-factor authentication via the Steam mobile app (which requires your mobile phone number to set up). If you don't use the app, Valve imposes [temporary trade blocks](http://steamed.kotaku.com/steam-users-think-valves-new-trading-restrictions-go-to-1762428792) on any inventory items you try to sell.
+
+# Full-disk encryption
+
+The password on your operating system's user account protects it against unauthorized access. However, the files stored on your hard drive or SSD are normally left unencrypted; this means someone with physical access to your computer can boot into their own system, clone the data from your disk, and access your files.
+
+The recommended defense for this sort of attack is **full-disk encryption**. This requires you to type a passphrase when booting your operating system; the passphrase is used to derive the encryption key that encrypts and decrypts your filesystem. Here are some details by OS:
+
+- **Linux**: Many distros are capable of using Linux Unified Key Setup (LUKS) to provide filesystem encryption. Some distros such as Ubuntu allow you to set up LUKS as a step within the installer.
+- **Mac OS**: You can enable File Vault in your Mac's System Settings; this will by default encrypt the entire disk. If you dual-boot with Windows or Linux, setting up File Vault becomes more complicated.
+- **Windows**: Traditionally, Windows uses BitLocker (in Professional versions of Windows) to provide full-disk encryption. Some newer computers running Windows 10 allow you to enable Device Encryption if you have a Microsoft account. Device Encryption is similar to using BitLocker, but the catch is that the encryption keys are backed up to your Microsoft account (so Microsoft could potentially use them to transparently provide data for law enforcement).
+- **iOS**: Recent versions of iOS automatically encrypt your data, as long as you set a PIN or password to unlock your device.
+- **Android**: You can enable device encryption in Settings -> Security.

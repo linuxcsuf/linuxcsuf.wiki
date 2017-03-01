@@ -1,4 +1,4 @@
-ZNC is a program that maintains persistent connections to IRC networks, receiving messages even when your computer offline. You point your IRC client to the system running ZNC, and it automatically joins your preferred IRC channels and displays a transcript of what happened while you were away.
+ZNC is a program that maintains persistent connections to [Internet Relay Chat (IRC)](https://en.wikipedia.org/wiki/Internet_Relay_Chat) networks, receiving messages even when your computer is offline. You point your IRC client to the system running ZNC, and it automatically joins your preferred IRC channels and displays a transcript of what happened while you were away.
 
 This page demonstrates how to quickly get started with ZNC. Additional information can be found in the [ZNC wiki](http://wiki.znc.in/ZNC).
 
@@ -84,7 +84,7 @@ Then enable it by running:
 
 # Using the web interface
 
-The `webadmin` module provides a web interface into ZNC. Just point your web browser to the domain/IP and port number of the ZNC instance and log in with your ZNC username and password. For instance: `http://localhost:6667` or `https://localhost:6697`
+The `webadmin` module provides a web interface into ZNC's configuration. Just point your web browser to the domain/IP and port number of the ZNC instance and log in with your ZNC username and password. For instance: `http://localhost:6667` or `https://localhost:6697`
 
 ZNC generates a self-signed certificate if you previously enabled SSL. As a result, your web browser will warn you that the certificate isn't trusted; however, you can safely override the warning and connect anyway. (It's also possible to [replace the self-signed certificate](http://wiki.znc.in/Signed_SSL_certificate) in order to avoid the warning in the first place.)
 
@@ -93,7 +93,7 @@ ZNC generates a self-signed certificate if you previously enabled SSL. As a resu
 Click on the "Your Settings" link in the sidebar to edit your ZNC settings and add IRC networks. Here is a description of each section:
 
 - **Authentication**: You can change your ZNC username and password here.
-- **IRC Information**: You can change your nick and other information shown to IRC users here.
+- **IRC Information**: You can change the default nick and other information shown to IRC users here. These items are explained further in the next section.
 - **Networks**: Lists the networks you have added (more information in the next section).
 - **Modules**: Lists available modules and allows you to enable or disable them. In addition to the defaults (`chansaver`, `controlpanel`), I like to enable `log`, which stores a copy of all messages in ZNC's data directory; I can then easily back up these messages with other Linux utilities.
 - **Default Settings**: You can tell ZNC to use certain IRC channel modes by default, and how many messages to buffer while you are away (if too many messages arrive, the oldest ones are dropped from the buffer).
@@ -114,8 +114,8 @@ Under the **Networks** section in the user settings, click the "Add" link to add
     - **Realname**: A verbose identifier that can hold just about any extra information. It could be your real name, email address, website, etc. If you don't care to put any extra info, you can just copy-paste your nick here.
     - **BindHost**: Each computer connecting to IRC is identified in a "ident@host" format. This controls the "host" portion of that string. Leave it blank to have it default to your IP address. (The ZNC wiki talks about [how to properly configure a BindHost](http://wiki.znc.in/FAQ#What_are_BINDHOSTS_and_why_can.27t_I_make_mine_work.3F).)
     - **Quit Message**: Text that is shown to IRC users when you quit ZNC. It's not particularly important, so you can just leave the default setting.
-    - **Active**: A flag that tells ZNC to be connected or disconnected from the IRC network. Usually you want this enabled.
-    - **Servers of this IRC network**: Here, you enter the domain name (or IP address), port number, and (optionally) password used to connect to the IRC network. It is possible to specify multiple servers and whether a server uses SSL. For instance, I use the following entries for Freenode: `chat.freenode.net +6697` `chat.freenode.net +7000` `chat.freenode.net +7070`
+    - **Active**: A flag that tells ZNC whether to connect you to the IRC network. Typically you want this enabled.
+    - **Servers of this IRC network**: Here, you enter the domain name (or IP address), port number, and (optionally) password used to connect to the IRC network. It is possible to specify multiple servers (one line for each server) and whether a server uses SSL (put a `+` in front of the port number). For instance, I use the following entries for Freenode: `chat.freenode.net +6697`, `chat.freenode.net +7000`, `chat.freenode.net +7070`
     - **Trusted SSL fingerprints of this IRC network**: If the IRC network uses a self-signed certificate, you should add its fingerprint here to prevent spurious certificate errors.
     - **Flood protection** and **Channel join delay**: Congestion control mechanisms; the defaults should be fine.
     - **Server encoding**: Typically you want UTF-8, but you can customize this if you're dealing with a strange network.
@@ -150,6 +150,8 @@ In your IRC client, specify the following parameters:
 - **SSL**: Enabled, if you previously enabled SSL in the initial configuration.
 - **Username**: Your ZNC username, plus `/`, plus your network name (e.g. `james/freenode`).
 - **Password**: Your ZNC password. If your IRC client doesn't have a separate username field, use the above username, plus `:`, plus your ZNC password (e.g. `james/freenode:myzncpass`).
+
+Your IRC client should automatically "join" the channels you added earlier.
 
 ## Authenticating with NickServ
 
