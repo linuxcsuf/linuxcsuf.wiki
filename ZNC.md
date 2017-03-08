@@ -6,7 +6,7 @@ This page demonstrates how to quickly get started with ZNC. Additional informati
 
 **ZNC can only keep you connected to IRC if the machine it's running on is powered on and connected to the Internet.** In other words, that laptop you take everywhere isn't a good candidate for running ZNC. (But you can run ZNC on a *different* machine and connect to it using an IRC client on your laptop.)
 
-If you can afford a virtual private server (VPS), it's one of the best ways to use ZNC. If you have an energy-efficient desktop machine, a Raspberry Pi, or something similar that you can leave running 24/7, you can install ZNC on that machine and configure your router with a port-forwarding rule (plus [Dynamic DNS](https://en.wikipedia.org/wiki/Dynamic_DNS) if supported). ZNC supports multiple users concurrently, so you may be able to get a friend to run a shared ZNC server if you can't reliably run ZNC yourself.
+If you can afford a virtual private server (VPS), it's one of the best ways to use ZNC. If you have an energy-efficient desktop machine, a Raspberry Pi, or something similar that you can leave running 24/7, you can install ZNC on that machine and configure your router with a port-forwarding rule (plus [Dynamic DNS](https://en.wikipedia.org/wiki/Dynamic_DNS) if your router supports it). ZNC can serve multiple users concurrently, so you may be able to get a friend to run a shared ZNC server if you can't reliably run ZNC yourself.
 
 ## Ubuntu 16.04 LTS
 
@@ -93,10 +93,10 @@ ZNC generates a self-signed certificate if you previously enabled SSL. As a resu
 Click on the "Your Settings" link in the sidebar to edit your ZNC settings and add IRC networks. Here is a description of each section:
 
 - **Authentication**: You can change your ZNC username and password here.
-- **IRC Information**: You can change the default nick and other information shown to IRC users here. These items are explained further in the next section.
-- **Networks**: Lists the networks you have added (more information in the next section).
+- **IRC Information**: You can change the default nick and other information shown to IRC users here. These items are explained further in the "Adding a network" section.
+- **Networks**: Lists the networks you have added (more information in the "Adding a network" section).
 - **Modules**: Lists available modules and allows you to enable or disable them. In addition to the defaults (`chansaver`, `controlpanel`), I like to enable `log`, which stores a copy of all messages in ZNC's data directory; I can then easily back up these messages with other Linux utilities.
-- **Default Settings**: You can tell ZNC to use certain IRC channel modes by default, and how many messages to buffer while you are away (if too many messages arrive, the oldest ones are dropped from the buffer).
+- **Default Settings**: You can change the default IRC channel settings here. These items are explained further in the "Adding a channel" section.
 - **Flags**: Miscellaneous settings. I like to disable **Auto Clear Chan Buffer** (so that I can log in with another IRC client and still see the old messages) and enable **Multi Clients** (self-explanatory) and **Prepend Timestamps** (adds a timestamp to messages replayed from the buffer).
 - **ZNC Behavior**: More miscellaneous settings. I like to change the **Timestamp Format** to contain `%D`, which displays the date along with the timestamp.
 
@@ -119,7 +119,7 @@ Under the **Networks** section in the user settings, click the "Add" link to add
     - **Trusted SSL fingerprints of this IRC network**: If the IRC network uses a self-signed certificate, you should add its fingerprint here to prevent spurious certificate errors.
     - **Flood protection** and **Channel join delay**: Congestion control mechanisms; the defaults should be fine.
     - **Server encoding**: Typically you want UTF-8, but you can customize this if you're dealing with a strange network.
-- **Channels**: Lists the channels you have added (more information in the next section). If you're just adding a new network, you can't do anything here yet.
+- **Channels**: Lists the channels you have added (more information in the "Adding a channel" section). If you're just adding a new network, you can't do anything here yet.
 - **Modules**: Lists available modules and allows you to enable or disable them. There are a couple of modules I use:
     - **keepnick**: This module automatically assigns you your primary nick when it becomes available. This is useful when network conditions cause ZNC to disconnect and quickly reconnect with your alt nick.
     - **sasl**: This module authenticates your ZNC user to NickServ (more information in a later section).
@@ -134,9 +134,9 @@ Under the **Channels** section in the network settings, click the "Add" link to 
 - **Channel Info**
     - **Channel Name**: The IRC channel you want to add (e.g. `#linuxcsuf`).
     - **Key**
-    - **Buffer Count**
+    - **Buffer Count**: How many messages to buffer while you are away (if too many messages arrive, the oldest ones are dropped from the buffer).
     - **Default Modes**
-- **Flags**: Make sure **Save to config** is enabled and the others are disabled. **Auto Clear Chan Buffer** is inherited from your user settings by default, but you can customize it.
+- **Flags**: Make sure **Save to config** is enabled and the others are disabled. **Auto Clear Chan Buffer** is inherited from your user settings by default, but you can enable or disable it as you wish.
 - **Module stickychan**: If you enabled the "stickychan" module earlier, you'll want to enable the **Channel is sticky** flag.
 
 When you have made the desired changes, click the "Save and return" button or the "Save and continue" button to save your settings. **No changes on the page will be saved unless you click either Save button.**
@@ -159,7 +159,7 @@ If you want to reserve a particular nick on IRC so that you can always use it, y
 
     /msg NickServ REGISTER <secret-password> <email-address>
 
-In the case of Freenode, you'll get an email address with a token that you send to NickServ in order to prove that you control the registered email address. Once you complete the registration, you will need to authenticate with NickServ each time you connect to IRC. ZNC can do this automatically with the **sasl** module (preferred) or with the **nickserv** module.
+In the case of Freenode, you'll get an email with a token that you send to NickServ in order to prove that you control the registered email address. Once you complete the registration, you will need to authenticate with NickServ each time you connect to IRC. ZNC can do this automatically with the **sasl** module (preferred) or with the **nickserv** module.
 
 Make sure the **sasl** module is enabled, then go to your IRC client and enter the following commands:
 
