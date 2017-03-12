@@ -117,6 +117,10 @@ then orphaned.  The zombie orphan gets reparented to PID 1 (init).
 Fortunately, PID 1 calls wait() on its children every now and then.  If it
 didn't, there could eventually be a zombie uprising in the system.
 
+## Memory segmentation
+
+TODO
+
 ## Desktop
 
 The desktop is the software that displays a graphical environment.  On Linux
