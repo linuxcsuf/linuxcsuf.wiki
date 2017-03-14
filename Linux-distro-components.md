@@ -1,10 +1,10 @@
 ## Basics
 A proper distribution (Live-only distros not included) includes
-* a [package manager](http://en.wikipedia.org/wiki/Package_manager) 
+* a [package manager](https://en.wikipedia.org/wiki/Package_manager) 
 * one or more package repositories
 * tailored configuration files
 * documentation
-* (optionally) one or more pre-configured [Desktop Environments](http://en.wikipedia.org/wiki/Desktop_environment)
+* (optionally) one or more pre-configured [Desktop Environments](https://en.wikipedia.org/wiki/Desktop_environment)
 
 ## Distros
 * **Major base distros and derivatives**: 
@@ -37,7 +37,7 @@ The Linux package paradigm is unlike those you may be familiar with: downloading
 
 
 ## Key points
-Things to look for while [distro hopping](http://www.reddit.com/r/DistroHopping): 
+Things to look for while [distro hopping](https://www.reddit.com/r/DistroHopping): 
 
 * *Maintenance*: 
     * package quality vs quantity
@@ -60,7 +60,7 @@ Things to look for while [distro hopping](http://www.reddit.com/r/DistroHopping)
 ## GUI
 Dependent on the vastness and variety of packages available in your distro's repos, you can change out individual components or switch to an entirely different desktop environment. 
 
-These Desktop Environments (DEs) often bundle together a [Window Manager](http://en.wikipedia.org/wiki/Window_manager), [Login/Display Manager](http://en.wikipedia.org/wiki/Display_manager), a [dock](http://en.wikipedia.org/wiki/Comparison_of_desktop_application_launchers)/[panel](http://en.wikipedia.org/wiki/Gnome-panel) as well as applications (built with a specific GUI toolkit) such as a text editor, calculator, image viewer, video player, web browser, etc.
+These Desktop Environments (DEs) often bundle together a [Window Manager](https://en.wikipedia.org/wiki/Window_manager), [Login/Display Manager](https://en.wikipedia.org/wiki/Display_manager), a [dock](https://en.wikipedia.org/wiki/Comparison_of_desktop_application_launchers)/[panel](https://en.wikipedia.org/wiki/Gnome-panel) as well as applications (built with a specific GUI toolkit) such as a text editor, calculator, image viewer, video player, web browser, etc.
 
 * **Popular Desktop Environments**: 
     * [Cinnamon](http://cinnamon.linuxmint.com)
@@ -107,12 +107,12 @@ These Desktop Environments (DEs) often bundle together a [Window Manager](http:/
 * **Popular Display Managers**: 
     * [GDM](https://en.wikipedia.org/wiki/GNOME_Display_Manager) (Gnome)
     * KDM (KDE)
-    * [LightDM](http://en.wikipedia.org/wiki/LightDM)
+    * [LightDM](https://en.wikipedia.org/wiki/LightDM)
     * [SLiM](http://slim.berlios.de/)
 
 You can theme entire DEs or individual components: WMs, GUI toolkits, icon sets, mouse cursor, display manager, widgets ([conky](https://en.wikipedia.org/wiki/Conky_%28software%29)), etc.
 
-* **Display Servers**: [X.org's X11](http://en.wikipedia.org/wiki/X11) (referred to as "X"), [Wayland](http://en.wikipedia.org/wiki/Wayland_%28display_server_protocol%29), and Canonical's [Mir](http://en.wikipedia.org/wiki/Mir_%28display_server%29).
+* **Display Servers**: [X.org's X11](https://en.wikipedia.org/wiki/X11) (referred to as "X"), [Wayland](https://en.wikipedia.org/wiki/Wayland_%28display_server_protocol%29), and Canonical's [Mir](https://en.wikipedia.org/wiki/Mir_%28display_server%29).
 
 ## Timeline
 [Linux distribution timeline](http://futurist.se/gldt/): [**here**](http://futurist.se/gldt/wp-content/uploads/12.10/gldt1210.png)
