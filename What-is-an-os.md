@@ -61,8 +61,6 @@ to display a graphical login screen).  After spawning the master shell script,
 init occasionally calls wait() on orphaned processes to clean up their
 meta-information.
 
-TODO: article about orphaned versus zombie processes.
-
 Init runs for the entire lifetime of the system.  If it dies, bad things
 *will* happen.  (Some systems kernel panic if init dies.)
 
