@@ -30,6 +30,7 @@ Computing basics series:
 Stuff you always wanted to know but couldn't find on the Internet:
 
 * [XMPP with Google Hangouts](https://github.com/linuxcsuf/linuxcsuf/wiki/XMPP-with-Google-Hangouts)
+* [Mythbusting Arch Linux](https://github.com/linuxcsuf/linuxcsuf/wiki/Mythbusting-Arch-Linux)
 * [Understanding polkit](https://github.com/linuxcsuf/linuxcsuf/wiki/Understanding-polkit)
 
 Humor and Miscellanea:
