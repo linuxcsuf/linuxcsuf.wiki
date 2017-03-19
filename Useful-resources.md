@@ -1,26 +1,24 @@
 A list of some great resources for learning more about Linux
 
-## Documentation
-
-* `man` pages
-* `/usr/doc`
-* `/usr/share/doc`
-* [InstallGentoo Wiki](https://wiki.installgentoo.com/) := Lots of information
-  and advice, especially for new users getting started with Linux.
-
 ## Distro-specific documentation
 
 Your distribution often comes with some really great documentation.
 Frequently, good chunks of this documentation applies to other distros.
 
+* Onboard documentation (if your system has them)
+	* `man` pages
+	* `/usr/doc`
+	* `/usr/share/doc`
 * [Arch Wiki](https://wiki.archlinux.org/) := Originally intended for Arch
   Linux, but most of its articles are distro-agnostic.  It has a reputation as
   one of the most complete Linux wikis out there.
+* [openSUSE](http://doc.opensuse.org/) := SUSE has always had a reputation for
+  excellent documentation.  Most material applies to other distros.
+* [SUSE Enterprise Linux](https://www.suse.com/documentation/) :=
+  Documentation for SUSE Enterprise Linux
 * [RHEL](https://access.redhat.com/documentation/en/red-hat-enterprise-linux/)
   := Red Hat Enterprise Linux has very professional documentation.  This also
   applies directly to CentOS and other "clones."
-* [SuSE](https://www.suse.com/documentation/) := SuSE was also known for
-  excellent documentation
 * Slackware
 	* Installation DVD := contains quite a few useful HOWTOs
 	* [Slackbook](http://www.slackbook.org/) := The original book
@@ -29,6 +27,20 @@ Frequently, good chunks of this documentation applies to other distros.
 	* [New Slackware wiki](http://docs.slackware.com/) (Slackware
 	  Documentation Project)
 	* [Old Slackware wiki](http://slackwiki.com/)
+
+## Distro-agnostic websites
+
+* [DistroWatch.com](http://distrowatch.com/) := compiles release announcements
+  and other useful info about distributions.
+* [InstallGentoo Wiki](https://wiki.installgentoo.com/) := Lots of information
+  and advice, especially for new users getting started with Linux.  (Fair
+  warning: this is an offshoot of the 4chan /g/ community.  There is some
+  strong language.)
+* [LinuxQuestions.org](https://www.linuxquestions.org/) := Forums.  There are
+  general forums and distro-specific forums.  There is a heavy bias toward
+  Slackware, which uses a forum here as the official forum of the distro.  As
+  a result, performing a web search for an oddball problem frequently yields
+  results here.
 
 ## Books
 
@@ -52,9 +64,9 @@ Frequently, good chunks of this documentation applies to other distros.
 
 ## Blogs and News sites
 
-* [DistroWatch.com](http://distrowatch.com/) := compiles release announcements
-  of distributions from around the Internet.  There is also a weekly review
-  column.
+* [DistroWatch Weekly](http://distrowatch.com/weekly.php) := Weekly column
+  that reviews distributions and other big announcements in the open source
+  world
 * [Dedoimedo](http://www.dedoimedo.com/) := A place to learn a lot about a
   lot.  This blog contains many distribution reviews and other intelligent
   discourse about the general direction of Linux development.
@@ -82,3 +94,6 @@ Frequently, good chunks of this documentation applies to other distros.
 * [Pepper and Carrot](http://www.peppercarrot.com/) := A fantasy webcomic
   drawn entirely using open source software (Krita) and distributed under the
   Creative Commons Attribution 4.0 license.
+* [User Friendly](http://ars.userfriendly.org/) := A geek webcomic that
+  appeals to Linux users.  The author has vanished.
+* [xkcd](https://www.xkcd.com/) := Lots of technical humor
