@@ -80,7 +80,7 @@ Many of Chromium's hidden settings are accessible from the Flags page. Navigate 
 
 You can see which plugins are installed by navigating to `chrome://plugins`. They include the PDF viewer, Widevine (for playback of some DRM-protected media), and Adobe Flash. You can disable these if you wish, and you can use the `--disable-bundled-ppapi-flash` command-line switch to start Chrome with Flash disabled.
 
-**Update:** Starting in Chrome 57, the `chrome://plugins` page is disabled, and [all plugins are enabled with no option to disable them](https://bugs.chromium.org/p/chromium/issues/detail?id=686430). It is still possible to manage Flash and the PDF viewer in the content settings page (`chrome://settings/content`).
+**Update:** Starting in Chrome 57, the `chrome://plugins` page is disabled, and [all plugins are enabled with no option to disable them](https://bugs.chromium.org/p/chromium/issues/detail?id=686430). It is still possible to use the content settings page (`chrome://settings/content`) to manage Flash, Widevine (via "Protected content") and the PDF viewer.
 
 It's important to note that all of the "classic" browser plugins, including Flash, Java, and Silverlight, are being phased out for security reasons. Unfortunately, if you absolutely need such plugins for a legacy web application, the best options are Internet Explorer (for ActiveX plugins) and SeaMonkey\* (for NPAPI plugins). Be sure to use those browsers only for sites that require the given plugins.
 
@@ -98,9 +98,37 @@ Finally, ChromeOS (and the open-source ChromiumOS) has limited support for runni
 
 # Privacy
 
-Even without extensions, Chromium has a decent set of privacy controls. It is possible to block or allow cookies, images, JavaScript, and other APIs on a site-by-site basis\*. You can also enable the "Do Not Track" header if you wish. Even if you don't change any other settings, it's a good idea to block third-party cookies and set plugin permissions\*\* to "Let me choose when to run plugin content" for security reasons.
+Even without extensions, Chromium has a decent set of privacy controls. The [content settings page](img/chromium_new_settings_content.png) (`chrome://settings/content`) makes it possible to block or allow cookies, images, JavaScript, and other APIs on a site-by-site basis\*. Even if you don't change most of these settings, it's a good idea to block third-party cookies and set Flash permissions\*\* to "Block sites from running Flash"  for security reasons.
 
-You can also control some of the settings that send information to Google and other services. They are detailed in [this whitepaper](https://www.google.com/intl/en/chrome/browser/privacy/whitepaper.html). (TODO: elaborate on these service settings)
+The main settings page (`chrome://settings`) has additional privacy controls, though you may have to toggle the [*Advanced* dropdown](img/chromium_new_settings_advanced.png) to see them. These additional settings control the "Do Not Track" header and some information that Chromium sends to Google and other services:
+
+- *Use a web service to help resolve navigation errors*
+  - This setting allows Chromium to detect problems when you cannot reach a webpage. In most cases, the URL (minus any GET parameters) is sent to Google in order to provide helpful information.
+  - Enabled by default.
+- *Use a prediction service to help complete searches and URLs typed in the address bar*
+  - This setting allows your default search engine to provide search suggestions; as you type in the Omnibox, the typed text is sent to the search provider. (In other words, if Google is your default search engine, the search text you type is sent to Google.) Since the default search engine affects other features, such as the New Tab page, you may want to change the default search engine in addition to disabling this setting.
+  - Enabled by default.
+- *Use a prediction service to load pages more quickly*
+  - This setting enables a local prediction service, which attempts to guess which pages will be requested, and pre-fetch them. This consumes bandwidth and allows the pre-fetched website to set cookies, even if you do not actually visit the page.
+  - This setting does **not** control the pre-fetching of links when a webpage marks links with the `rel="prefetch"` or `rel="next"` attributes. Such links are *always* pre-fetched unless you block third-party cookies.
+  - Enabled by default.
+- *Automatically report details of possible security incidents to Google*
+  - This setting helps enhance Safe Browsing (below) by sending website security information to Google periodically, and whenever a website is blocked by Safe Browsing.
+  - Disabled by default.
+- *Protect you and your device from dangerous sites*
+  - This setting enables the Google Safe Browsing service, which periodically downloads domain blocklists from Google. If the browser attempts to connect to a website on the blocklist, the connection will be blocked and [a big red warning](https://www.google.com/intl/en/chrome/assets/common/images/screenshots/privacy/03-malware.png) will appear. In addition, if a website is not on the blocklist but appears suspicious, the browser will send some page information to Google for analysis.
+  - Enabled by default.
+- *Automatically send usage statistics and crash reports to Google*
+  - This setting does pretty much what it says; it sends Google telemetry (which features of Chrome you use, how often you use them, etc.) and crash reports. The Chrome developers use this information to fix bugs and focus on improving features that are used the most.
+  - Only available in *Google Chrome* and *Google Chrome Canary*.
+  - Disabled by default, although Chrome will prompt you upon either download or first launch of the browser.
+- *Send a "Do Not Track" request with your browsing traffic*
+  - This setting enables the HTTP header `DNT: 1`, which requests websites to disable their usual tracking behavior. However, [websites do not necessarily respect this header](https://en.wikipedia.org/wiki/Do_Not_Track#Effectiveness).
+  - Disabled by default.
+- *Use a web service to help resolve spelling errors*
+  - This setting enables Google's spell-checking service for text fields on websites (except for password fields); as you type, the content of the text field is sent to Google. Since Chromium also supports local spell-checking, it's not necessary to enable this setting.
+  - Disabled by default.
+- For more detailed information, see [this whitepaper](https://www.google.com/intl/en/chrome/browser/privacy/whitepaper.html). 
 
 Finally, you can use Incognito tabs as a convenience feature. Incognito tabs store data separately from the main profile, and the browser clears history, cache, and other browsing data from Incognito tabs after all the tabs are closed. It's important to note that Incognito tabs do **not** hide your browsing activity from networked devices, and they do **not** sufficiently hide your identity from websites. If you want to browse with some degree of anonymity, use Tor or a trustworthy VPN service.
 
@@ -108,4 +136,4 @@ Finally, you can use Incognito tabs as a convenience feature. Incognito tabs sto
 
 \* Although Chrome for Android has several of these settings, it is less flexible about how you can block or allow individual sites. However, if you are signed in with your Google account, any settings synced from desktop Chrome override the Android settings (TODO: needs verification).
 
-\*\* Starting in Chrome 55, this permission specifically controls Flash; the ideal (and eventual default) setting is "Block sites from running Flash".
+\*\* Since Chrome 55; previously, this permission also controlled other plugin content and the ideal setting was "Let me choose when to run plugin content".
