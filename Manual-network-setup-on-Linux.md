@@ -80,15 +80,19 @@ If you need to change the MAC address on an interface, use the following sequenc
 
 - Using *net-tools*:
 
-    ifconfig eth0 down
-    ifconfig eth0 hw ether aa:bb:cc:11:22:33
-    ifconfig eth0 up
+```
+ifconfig eth0 down
+ifconfig eth0 hw ether aa:bb:cc:11:22:33
+ifconfig eth0 up
+```
 
 - Using *iproute2*
 
-    ip link set eth0 down
-    ip link set eth0 address aa:bb:cc:11:22:33
-    ip link set eth0 up
+```
+ip link set eth0 down
+ip link set eth0 address aa:bb:cc:11:22:33
+ip link set eth0 up
+```
 
 # Wi-Fi authentication
 
