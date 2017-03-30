@@ -32,6 +32,7 @@ Frequently, good chunks of this documentation applies to other distros.
 
 * [DistroWatch.com](http://distrowatch.com/) := compiles release announcements
   and other useful info about distributions.
+* [explainshell.com](http://www.explainshell.com/) := dissect shell commands
 * [InstallGentoo Wiki](https://wiki.installgentoo.com/) := Lots of information
   and advice, especially for new users getting started with Linux.  (Fair
   warning: this is an offshoot of the 4chan /g/ community.  There is some
