@@ -78,9 +78,23 @@ Many of Chromium's hidden settings are accessible from the Flags page. Navigate 
 
 # Plugins
 
-You can see which plugins are installed by navigating to `chrome://plugins`. They include the PDF viewer, Widevine (for playback of some DRM-protected media), and Adobe Flash. You can disable these if you wish, and you can use the `--disable-bundled-ppapi-flash` command-line switch to start Chrome with Flash disabled.
+Chromium and Chrome contain several built-in plugins, including:
 
-**Update:** Starting in Chrome 57, the `chrome://plugins` page is disabled, and [all plugins are enabled with no option to disable them](https://bugs.chromium.org/p/chromium/issues/detail?id=686430). It is still possible to use the content settings page (`chrome://settings/content`) to manage Flash, Widevine (via "Protected content") and the PDF viewer.
+- *Native Client* (a.k.a. NaCl)
+  - Provides sandboxing for plugins to help prevent malware from escaping the browser. It originally played a role in securing older, NPAPI plugins, but Chromium no longer supports NPAPI.
+- *PDF Viewer*
+  - Renders PDF documents inside the browser tab so that you don't have to use a separate application, such as Adobe Reader.
+  - Can be disabled via the *PDF Documents* setting under `chrome://settings/content` in Chromium 55 and later.
+- *Widevine Content Decryption Module*
+  - A content decryption module for EME, allowing for playback of some DRM-protected media. Chromium can be built with or without Widevine; some Linux distros package Widevine separately, and others include it in their base install. Google Chrome and Google Chrome Canary always include Widevine.
+  - Can be disabled via the *Protected content* setting under `chrome://settings/content` in Chromium 57 and later.
+- *Adobe Flash Player*
+  - Renders Flash content inside the browser. Chromium is usually built without Flash, but the settings for Flash remain, just in case. Google Chrome and Google Chrome Canary include Flash, except on Android and iOS.
+  - Can be disabled via the *Flash* setting under `chrome://settings/content` in Chromium 55 and later.
+- *Google Update*
+  - Automatically updates desktop versions of Google Chrome and Google Chrome Canary. This plugin is not included in any other browser.
+
+The `chrome://plugins` page, which existed in Chromium 56 and earlier, allowed you to view and disable installed plugins. It has been [removed in Chromium 57](https://bugs.chromium.org/p/chromium/issues/detail?id=686430), so plugins can no longer be disabled individually (aside from Flash, Widevine, and the PDF viewer).
 
 It's important to note that all of the "classic" browser plugins, including Flash, Java, and Silverlight, are being phased out for security reasons. Unfortunately, if you absolutely need such plugins for a legacy web application, the best options are Internet Explorer (for ActiveX plugins) and SeaMonkey\* (for NPAPI plugins). Be sure to use those browsers only for sites that require the given plugins.
 
@@ -98,7 +112,33 @@ Finally, ChromeOS (and the open-source ChromiumOS) has limited support for runni
 
 # Privacy
 
-Even without extensions, Chromium has a decent set of privacy controls. The [content settings page](img/chromium_new_settings_content.png) (`chrome://settings/content`) makes it possible to block or allow cookies, images, JavaScript, and other APIs on a site-by-site basis\*. Even if you don't change most of these settings, it's a good idea to block third-party cookies and set Flash permissions\*\* to "Block sites from running Flash"  for security reasons.
+Even without extensions, Chromium has a decent set of privacy controls. However, these settings and their documentation mainly apply to desktop and ChromeOS users. Although these settings do not necessarily exclude mobile devices, *it may be best to avoid using Chrome on Android and iOS if you are concerned about privacy*. Other browsers, such as Vivaldi, may have different settings for the following sections.
+
+## Chrome Sync
+
+You can [sign in to Chrome or Chromium with a Google Account](https://support.google.com/chrome/answer/185277) and synchronize your bookmarks, history, passwords, and other settings across devices. However, only passwords are encrypted by default, which means Google can read your bookmarks and history and use it to tailor search results, for instance.
+
+You can [set a custom passphrase for Chrome Sync](https://support.google.com/chrome/answer/1181035) to encrypt all sync data such that Google cannot read it. However, you will need to reset Chrome Sync (which erases sync data from Google's servers) if you forget the custom passphrase.
+
+Because Chrome Sync depends on a Google account, it can be difficult to sign in with multiple Google accounts. Create a separate browser profile for each Google account; or better yet, don't use Chrome Sync at all.
+
+## Search engine
+
+The default search engine in Chrome and Chromium is, of course, Google. Other built-in search engines include Bing, Yahoo, AOL, and Ask.com. Changing the default search engine will impact searches and search suggestions in the Omnibox, URL suggestions in the Omnibox and `chrome://settings` page, and the appearance of the New Tab page.
+
+As long as you aren't on a mobile device, you can set any search engine you want by navigating to `chrome://settings/searchEngines`, filling out the input fields under *Other search engines*, and clicking the **Make default** button. [Here is a screenshot](img/chromium_search_engine.png).
+
+## Content settings
+
+The [content settings page](img/chromium_new_settings_content.png) (`chrome://settings/content`) makes it possible to block or allow cookies, images, JavaScript, and other APIs on a site-by-site basis\*. Even if you don't change most of these settings, it's a good idea to block third-party cookies and set Flash permissions\*\* to "Block sites from running Flash"  for security reasons.
+
+&nbsp;
+
+\* Although Chrome for Android has several of these settings, it is less flexible about how you can block or allow individual sites. However, if you are signed in with your Google account, any settings synced from desktop Chrome override the Android settings (TODO: needs verification).
+
+\*\* Since Chrome 55; previously, this permission also controlled other plugin content and the ideal setting was "Let me choose when to run plugin content".
+
+## Services and "Do Not Track"
 
 The main settings page (`chrome://settings`) has additional privacy controls, though you may have to toggle the [*Advanced* dropdown](img/chromium_new_settings_advanced.png) to see them. These additional settings control the "Do Not Track" header and some information that Chromium sends to Google and other services:
 
@@ -130,10 +170,12 @@ The main settings page (`chrome://settings`) has additional privacy controls, th
   - Disabled by default.
 - For more detailed information, see [this whitepaper](https://www.google.com/intl/en/chrome/browser/privacy/whitepaper.html). 
 
+## Passwords and forms
+
+Chromium has Autofill enabled by default, which remembers certain types of form fields such as your name, email and street addresses, phone numbers, and credit card numbers. [Autofill can leak your information](https://github.com/anttiviljami/browser-autofill-phishing), so disable it if you can.
+
+Chromium also requests to remember usernames and passwords of websites for you. You can even synchronize your passwords across devices with Chrome Sync. However, it's probably better to use a [dedicated password manager](https://github.com/linuxcsuf/linuxcsuf/wiki/Password-basics#password-management-software).
+
+## Incognito
+
 Finally, you can use Incognito tabs as a convenience feature. Incognito tabs store data separately from the main profile, and the browser clears history, cache, and other browsing data from Incognito tabs after all the tabs are closed. It's important to note that Incognito tabs do **not** hide your browsing activity from networked devices, and they do **not** sufficiently hide your identity from websites. If you want to browse with some degree of anonymity, use Tor or a trustworthy VPN service.
-
-&nbsp;
-
-\* Although Chrome for Android has several of these settings, it is less flexible about how you can block or allow individual sites. However, if you are signed in with your Google account, any settings synced from desktop Chrome override the Android settings (TODO: needs verification).
-
-\*\* Since Chrome 55; previously, this permission also controlled other plugin content and the ideal setting was "Let me choose when to run plugin content".
