@@ -168,7 +168,8 @@ The main settings page (`chrome://settings`) has additional privacy controls, th
 - *Use a web service to help resolve spelling errors*
   - This setting enables Google's spell-checking service for text fields on websites (except for password fields); as you type, the content of the text field is sent to Google. Since Chromium also supports local spell-checking, it's not necessary to enable this setting.
   - Disabled by default.
-- For more detailed information, see [this whitepaper](https://www.google.com/intl/en/chrome/browser/privacy/whitepaper.html). 
+
+For more detailed information, see [this whitepaper](https://www.google.com/intl/en/chrome/browser/privacy/whitepaper.html). 
 
 ## Passwords and forms
 

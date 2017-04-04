@@ -159,4 +159,5 @@ When setting a static IP, you may need to manually add routing rules. For exampl
 
 # More information
 
-SystemRescueCd has a very comprehensive [networking guide](http://www.system-rescue-cd.org/Sysresccd-Guide-EN-Networking).
+- SystemRescueCd has a very comprehensive [networking guide](http://www.system-rescue-cd.org/Sysresccd-Guide-EN-Networking).
+- A list of [deprecated networking commands and their replacements](https://dougvitale.wordpress.com/2011/12/21/deprecated-linux-networking-commands-and-their-replacements/) (TODO: add some of these examples to the page).
