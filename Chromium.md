@@ -72,6 +72,7 @@ Many of Chromium's hidden settings are accessible from the Flags page. Navigate 
 - Desktop
   - Set `#overscroll-history-navigation` to **Disabled**. This prevents Chromium from navigating backwards or forwards with certain laptop trackpad gestures (which are almost always unintentionally activated).
   - Set `#enable-fast-unload` to **Enabled**. This can sometimes speed up closing many browser tabs at once.
+  - Set `#enable-quic` to **Disabled**. This prevents websites from using the QUIC protocol, [which can bypass content blocking extensions](https://www.reddit.com/r/uBlockOrigin/comments/66k0eh/psa_disable_quic_in_your_chromiumbased_browser/).
 - Android
   - Set `#enable-ntp-popular-sites` to **Disabled**
   - Set `#enable-ntp-snippets` to **Disabled**. This prevents the stupid news feed from showing up on the New Tab page.
@@ -130,13 +131,22 @@ As long as you aren't on a mobile device, you can set any search engine you want
 
 ## Content settings
 
-The [content settings page](img/chromium_new_settings_content.png) (`chrome://settings/content`) makes it possible to block or allow cookies, images, JavaScript, and other APIs on a site-by-site basis\*. Even if you don't change most of these settings, it's a good idea to block third-party cookies and set Flash permissions\*\* to "Block sites from running Flash"  for security reasons.
+The [content settings page](img/chromium_new_settings_content.png) (`chrome://settings/content`) makes it possible to block or allow cookies, images, JavaScript, and other APIs on a site-by-site basis\*. Each content setting has a global default action, and exceptions can be made for individual sites and wildcard patterns (e.g. `*.google.com`). Here are the most important content settings:
+
+- *Cookies*: You can choose to accept or block cookies, or clear cookies when Chromium exits. The "All cookies and site data" submenu allows you to view and remove individual cookies and local data storage (used by JavaScript). There is also a separate check box setting which allows you to block third-party sites from reading and setting cookies; we strongly recommend enabling this setting since doing so greatly limits the extent to which advertisers and data brokers can link your different browsing sessions.
+- *Images*: You can choose whether to load or block image formats (like JPEG and PNG). This won't necessarily prevent images from being transferred in HTTP or XHR responses, nor will it block the website's favicon.
+- *JavaScript*: You can choose whether to load or block JavaScript content. This won't necessarily prevent scripts from being transferred in the HTTP response. Chromium will process `<noscript>` tags when JavaScript is disabled.
+- *Flash*: You can choose whether to load or block all Shockwave Flash content, have Chromium prompt you for each website that uses Flash, or load only "important" Flash content. The specific options seem to vary between different platforms and Chromium builds, and in any case the *Adobe Flash Player* PPAPI plugin (mentioned earlier) is required in order to use Flash. Before Chromium 55, this permission controlled all plugin content.
+- *Pop-ups*: You can choose whether to allow or block "pop-ups", which are dialog-like browser windows created by JavaScript or Flash content. Although pop-ups have legitimate uses, they have been far too often abused by malicious advertising scripts and the like. Keep this setting at "Do not allow any site to show pop-ups" except when you absolutely must enable pop-ups.
+- *Location*: You can choose whether to allow or block scripts from using the Geolocation API, or have Chromium prompt you for each website that requests your precise location. If you are already blocking JavaScript, you probably won't have to worry about this setting. Note that even without the Geolocation API, websites can still use your public IP address to query services for your approximate location.
+- *Notifications*: You can choose whether to allow or block scripts from using the Notifications API, or have Chromium prompt you for each website that asks to send notifications. If you are already blocking JavaScript, you probably won't have to worry about this setting.
+- *Microphone*: You can choose whether to block scripts from using your computer's microphone, or have Chromium prompt you for each website that asks to use the microphone. If you are already blocking JavaScript, you probably won't have to worry about this setting. There is also a drop-down menu you can use to select an audio input device.
+- *Camera*: You can choose whether to block scripts from using your computer's webcam, or have Chromium prompt you for each website that asks to use the camera. If you are already blocking JavaScript, you probably won't have to worry about this setting. There is also a drop-down menu you can use to select a webcam device.
+- *PDF Documents*: This is a simple check box toggle. If checked, PDF files will be downloaded and opened in your computer's default PDF viewer. If unchecked, PDF files will be loaded in a browser tab using the built-in *PDF Viewer* plugin.
 
 &nbsp;
 
 \* Although Chrome for Android has several of these settings, it is less flexible about how you can block or allow individual sites. However, if you are signed in with your Google account, any settings synced from desktop Chrome override the Android settings (TODO: needs verification).
-
-\*\* Since Chrome 55; previously, this permission also controlled other plugin content and the ideal setting was "Let me choose when to run plugin content".
 
 ## Services and "Do Not Track"
 
