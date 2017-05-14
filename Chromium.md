@@ -82,7 +82,7 @@ Many of Chromium's hidden settings are accessible from the Flags page. Navigate 
 Chromium and Chrome contain several built-in plugins, including:
 
 - *Native Client* (a.k.a. NaCl)
-  - Provides sandboxing for plugins to help prevent malware from escaping the browser. It originally played a role in securing older, NPAPI plugins, but Chromium no longer supports NPAPI.
+  - Provides a sandbox for other PPAPI plugins, and compiled "nexe" and "pexe" binaries in web applications. NaCl plays an important role in the browser's security by preventing malicious code from escaping the sandbox. It originally helped secure NPAPI plugins such as Java, but NPAPI has already been phased out and is no longer supported in Chromium 45 and later.
 - *PDF Viewer*
   - Renders PDF documents inside the browser tab so that you don't have to use a separate application, such as Adobe Reader.
   - Can be disabled via the *PDF Documents* setting under `chrome://settings/content` in Chromium 55 and later.
@@ -93,7 +93,7 @@ Chromium and Chrome contain several built-in plugins, including:
   - Renders Flash content inside the browser. Chromium is usually built without Flash, but the settings for Flash remain, just in case. Google Chrome and Google Chrome Canary include Flash, except on Android and iOS.
   - Can be disabled via the *Flash* setting under `chrome://settings/content` in Chromium 55 and later.
 - *Google Update*
-  - Automatically updates desktop versions of Google Chrome and Google Chrome Canary. This plugin is not included in any other browser.
+  - Automatically updates desktop versions of Google Chrome and Google Chrome Canary. This plugin is not included in other browsers.
 
 The `chrome://plugins` page, which existed in Chromium 56 and earlier, allowed you to view and disable installed plugins. It has been [removed in Chromium 57](https://bugs.chromium.org/p/chromium/issues/detail?id=686430), so plugins can no longer be disabled individually (aside from Flash, Widevine, and the PDF viewer).
 
@@ -106,6 +106,8 @@ It's important to note that all of the "classic" browser plugins, including Flas
 # Extensions & Apps
 
 If you're on a desktop browser, you can download many useful extensions from the [Chrome Web Store](https://chrome.google.com/webstore). When you click the blue "Add to Chrome" button, you'll be asked to grant any requested permissions. Check these carefully and make sure to only approve trustworthy extensions. (As usual, take reviews and ratings with a grain of salt.)
+
+Google Chrome (and Chrome Canary) ship with the [Google Docs Offline](https://chrome.google.com/webstore/detail/google-docs-offline/ghbmnnjooekpmoecnnnilnnbdlolhkhi) extension, which enables specific functionality in the Docs, Sheets, and Slides webapps. It's a good idea to install this extension if you use a Chromium build that doesn't include it by default.
 
 There are also themes, games, and apps available, but Google is phasing out the latter category [for some reason](http://blog.chromium.org/2016/08/from-chrome-apps-to-web.html). There's an ongoing effort to create a digital archive of Chrome apps, and [NW.js](http://nwjs.io/) seems to be capable of running Chrome apps.
 
