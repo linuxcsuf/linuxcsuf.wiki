@@ -19,10 +19,10 @@ begin to take steps to oust it.
 | Windows batch, Powershell | bash, sh |
 | Google Chrome, Firefox | SeaMonkey, Pale Moon, Lynx |
 | HTTP | Gopher |
-| GTK, QT | Tk, fltk, ncurses |
+| GTK, QT, [Electron][] | Tk, fltk, ncurses |
 | GNOME | KDE, XFCE, Window Maker |
 | i3wm | dwm |
-| systemd | openrc, Slackware's BSD-like init scripts |
+| [systemd][] | openrc, [Slackware's BSD-like init scripts][slack_init] |
 | GRUB | LILO |
 | UEFI | Legacy BIOS boot, Coreboot |
 | GRUB on UEFI | ELILO, efistub |
@@ -36,12 +36,15 @@ begin to take steps to oust it.
 | Trackpad | Trackball |
 | Internet of Things | Don't network your loo |
 | Name-brand headphones | Flat-response studio monitors |
-| The Rolling Stones | Rush, Yes, Meat Loaf, Triumph |
+| The Rolling Stones (or any overplayed rock music) | Rush, Yes, Meat Loaf, Triumph |
 | Techno-pop | Daft Punk, Infected Mushroom, Mike Oldfield |
 | [Oneitis][] | Casual dating |
 | Processed food | Greens and protein |
 | Lists of harmful things | Cat pictures |
 
+[Electron]: https://brandur.org/interfaces
+[systemd]: http://without-systemd.org/wiki/index.php/Main_Page
+[slack_init]: http://www.slackware.com/config/init.php
 [postmarketOS]: https://ollieparanoid.github.io/post/postmarketOS/
 [Oneitis]: http://www.doctornerdlove.com/oneitis/
 
@@ -52,3 +55,5 @@ See also:
 * [Stuff that rocks](http://suckless.org/rocks) - suckless.org
 * [Complicating the obvious](http://jewishworldreview.com/cols/sowell010616.php3) - Thomas Sowell
 * [Punishers and Moralists](http://genius.cat-v.org/erik-naggum/punishers-and-moralists) - Erik Naggum
+* [Why "Agile" and especially Scrum are terrible](https://michaelochurch.wordpress.com/2015/06/06/why-agile-and-especially-scrum-are-terrible/)
+* [Modern software development is cancer](http://www.dedoimedo.com/computers/software-development-cancer.html) - Dedoimedo
