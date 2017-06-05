@@ -1,50 +1,54 @@
-The linuxcsuf user group wishes it to be known that all software sucks.
-However, some software sucks more than others.  As a user, it is your job to
-find and promote the software that sucks less.
+This is a tongue-in-cheek list of things that we do not like paired with
+things that we do like.  Some of it will likely make you cringe or raise your
+eyebrows.  This is good; this means that you are coping with cognitive
+dissonance.
 
-As <del>an ongoing joke</del> a public service, here is a mapping of some
-psychologically harmful things to less harmful alternatives.
+Harmful mindsets tend to revolve around certain things, and these harmful
+mindsets need to be ousted.  The most effective way to combat harmful mindsets
+is to actively acknowledge their presence.  Unfortunately, these mindsets tend
+to lurk in deep recesses of the mind, so they generally go unnoticed.  By
+actively acknowledging the presence of a harmful mindset, you subconsciously
+begin to take steps to oust it.
 
 | Harmful | Alternatives |
 | ------- | ------------ |
 | Windows, OS X | Linux |
 | Eclipse, IntelliJ, Visual Studio | Vim, Emacs, Acme |
-| Emacs | Vim |
-| Vim | Emacs |
 | MS Office | LibreOffice, Calligra, LaTeX, markdown, troff |
 | MS Outlook | Thunderbird, Claws Mail, Mutt |
 | Windows batch, Powershell | bash, sh |
-| Google Chrome | Firefox |
-| Firefox | SeaMonkey, Pale Moon |
+| Google Chrome, Firefox | SeaMonkey, Pale Moon |
 | HTTP | Gopher |
-| GTK | QT |
-| QT | Tk, fltk, ncurses |
-| GNOME | XFCE, Window Maker |
+| GTK, QT | Tk, fltk, ncurses |
+| GNOME | KDE, XFCE, Window Maker |
 | i3wm | dwm |
-| systemd | Slackware's BSD-like init scripts |
-| Ubuntu, CentOS, Fedora, Arch Linux, Gentoo | Slackware |
+| systemd | openrc, Slackware's BSD-like init scripts |
 | GRUB | LILO |
-| Wayland | Good ol' X11 |
-| Apple iOS | Android |
-| Android | ??? |
-| Puppet | cfengine |
-| Ansible | autoyast, anaconda |
+| UEFI | Legacy BIOS boot, Coreboot |
+| GRUB on UEFI | ELILO, efistub |
+| Wayland | X11 |
+| Apple iOS, Android | Inferno on Nexus S (dead), Ubuntu Mobile (dead), [postmarketOS][] (WIP) |
+| Puppet, Ansible | cfengine, Salt Stack, autoyast, anaconda (kickstart mode), Kiwi |
 | Perforce | svn, git |
 | Twitter | IRC |
 | ARM, `x86_64` | RISC, MIPS, SPARC |
-| UEFI boot manager | Legacy BIOS boot, Coreboot |
 | Rubberdome keyboards | Buckling spring (IBM Model M style) |
 | Trackpad | Trackball |
 | Internet of Things | Don't network your loo |
 | Name-brand headphones | Flat-response studio monitors |
 | The Rolling Stones | Rush, Yes, Meat Loaf, Triumph |
 | Techno-pop | Daft Punk, Infected Mushroom, Mike Oldfield |
-| Oneitis | Casual dating |
+| [Oneitis][] | Casual dating |
 | Processed food | Greens and protein |
 | Lists of harmful things | Cat pictures |
+
+[postmarketOS]: https://ollieparanoid.github.io/post/postmarketOS/
+[Oneitis]: http://www.doctornerdlove.com/oneitis/
 
 See also:
 
 * [harmful.cat-v.org](http://harmful.cat-v.org/software/)
 * [Stuff that sucks](http://suckless.org/sucks/) - suckless.org
 * [Stuff that rocks](http://suckless.org/rocks) - suckless.org
+* [Complicating the obvious](http://jewishworldreview.com/cols/sowell010616.php3) - Thomas Sowell
+* [Punishers and Moralists](http://genius.cat-v.org/erik-naggum/punishers-and-moralists) - Erik Naggum
