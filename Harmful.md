@@ -17,7 +17,7 @@ begin to take steps to oust it.
 | MS Office | LibreOffice, Calligra, LaTeX, markdown, troff |
 | MS Outlook | Thunderbird, Claws Mail, Mutt |
 | Windows batch, Powershell | bash, sh |
-| Google Chrome, Firefox | SeaMonkey, Pale Moon |
+| Google Chrome, Firefox | SeaMonkey, Pale Moon, Lynx |
 | HTTP | Gopher |
 | GTK, QT | Tk, fltk, ncurses |
 | GNOME | KDE, XFCE, Window Maker |
