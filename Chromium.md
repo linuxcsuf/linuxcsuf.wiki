@@ -145,69 +145,69 @@ The content settings page (`chrome://settings/content`) makes it possible to blo
 
 ### Cookies
 
-![Material design settings page for Cookies](img/chrome_md_settings_content_cookies.png)
-
 You can choose to accept or block cookies, or clear cookies when Chromium exits. The "All cookies and site data" section allows you to view and remove individual cookies and local data storage (used by JavaScript). There is also an option to block third-party sites from reading and setting cookies; we strongly recommend enabling this setting since doing so greatly limits the extent to which advertisers and data brokers can link your different browsing sessions.
+
+[Screenshot](img/chrome_md_settings_content_cookies.png)
 
 ### Location
 
-![Material design settings page for Location](img/chrome_md_settings_content_location.png)
-
 You can choose whether to block scripts from using the Geolocation API, or have Chromium prompt you for each website that requests your precise location. (A third option to always allow location access is present in Chromium 58 and earlier.) If you are already blocking JavaScript, you probably won't have to worry about this setting. Note that even without the Geolocation API, websites can still use your public IP address to query services for your approximate location.
+
+[Screenshot](img/chrome_md_settings_content_location.png)
 
 ### Camera
 
-![Material design settings page for Camera](img/chrome_md_settings_content_camera.png)
-
 You can choose whether to block scripts from using your computer's webcam, or have Chromium prompt you for each website that asks to use the camera. If you are already blocking JavaScript, you probably won't have to worry about this setting. (A drop-down menu for selecting a webcam device is present in Chromium 58 and earlier.)
+
+[Screenshot](img/chrome_md_settings_content_camera.png)
 
 ### Microphone
 
-![Material design settings page for Microphone](img/chrome_md_settings_content_microphone.png)
-
 You can choose whether to block scripts from using your computer's microphone, or have Chromium prompt you for each website that asks to use the microphone. If you are already blocking JavaScript, you probably won't have to worry about this setting. (A drop-down menu for selecting an audio input device is present in Chromium 58 and earlier.)
+
+[Screenshot](img/chrome_md_settings_content_microphone.png)
 
 ### Notifications
 
-![Material design settings page for Notifications](img/chrome_md_settings_content_notifications.png)
-
 You can choose whether to block scripts from using the Notifications API, or have Chromium prompt you for each website that asks to send notifications. (A third option to always allow notifications is present in Chromium 58 and earlier.) If you are already blocking JavaScript, you probably won't have to worry about this setting.
+
+[Screenshot](img/chrome_md_settings_content_notifications.png)
 
 ### JavaScript
 
-![Material design settings page for JavaScript](img/chrome_md_settings_content_javascript.png)
-
 You can choose whether to load or block JavaScript content. This won't necessarily prevent scripts from being transferred in the HTTP response. Chromium will process `<noscript>` tags when JavaScript is disabled.
+
+[Screenshot](img/chrome_md_settings_content_javascript.png)
 
 ### Flash
 
-![Material design settings page for Flash](img/chrome_md_settings_content_flash.png)
-
 You can choose whether to load or block all Shockwave Flash content, have Chromium prompt you for each website that uses Flash, or load only "important" Flash content. The specific options seem to vary between different platforms and Chromium builds, and in any case the *Adobe Flash Player* PPAPI plugin (mentioned earlier) is required in order to use Flash. Before Chromium 55, this permission controlled all plugin content.
+
+[Screenshot](img/chrome_md_settings_content_flash.png)
 
 ### Images
 
-![Material design settings page for Images](img/chrome_md_settings_content_images.png)
-
 You can choose whether to load or block image file formats (like JPEG and PNG). This won't necessarily prevent images from being transferred in HTTP or XHR responses, nor will it block the website's favicon.
+
+[Screenshot](img/chrome_md_settings_content_images.png)
 
 ### Popups
 
-![Material design settings page for Popups](img/chrome_md_settings_content_popups.png)
-
 You can choose whether to allow or block "pop-ups", which are dialog-like browser windows created by JavaScript or Flash content. Although pop-ups have legitimate uses, they have been far too often abused by malicious advertising scripts and the like. Keep this setting at "Do not allow any site to show pop-ups" except when you absolutely must enable pop-ups.
+
+[Screenshot](img/chrome_md_settings_content_popups.png)
 
 ### PDF documents
 
-![Material design settings page for PDF documents](img/chrome_md_settings_content_pdfdocuments.png)
-
 This is a simple switch (or check box) toggle. If switched on (checked), PDF files will be downloaded and opened in your computer's default PDF viewer. If switched off (unchecked), PDF files will be loaded in a browser tab using the built-in *PDF Viewer* plugin.
+
+[Screenshot](img/chrome_md_settings_content_pdfdocuments.png)
 
 ### Protected Content
 
-![Material design settings page for Protected Content](img/chrome_md_settings_content_protectedcontent.png)
-
 This is a simple switch (or check box) toggle to enable or disable the *Widevine* plugin, which is used to play some DRM-protected media in the browser.
+
+[Screenshot](img/chrome_md_settings_content_protectedcontent.png)
 
 ## Services and "Do Not Track"
 
@@ -246,13 +246,9 @@ For more detailed information, see [this whitepaper](https://www.google.com/intl
 
 ## Passwords and forms
 
-![Material design settings page for Autofill](img/chrome_md_settings_autofill.png)
+Chromium has Autofill enabled by default, which remembers certain types of form fields such as your name, email and street addresses, phone numbers, and credit card numbers. [Autofill can leak your information](https://github.com/anttiviljami/browser-autofill-phishing), so disable it if you can. ([Screenshot](img/chrome_md_settings_autofill.png))
 
-Chromium has Autofill enabled by default, which remembers certain types of form fields such as your name, email and street addresses, phone numbers, and credit card numbers. [Autofill can leak your information](https://github.com/anttiviljami/browser-autofill-phishing), so disable it if you can.
-
-![Material design settings page for passwords](img/chrome_md_settings_passwords.png)
-
-Chromium also requests to remember usernames and passwords of websites for you. You can even synchronize your passwords across devices with Chrome Sync. However, it's probably better to use a [dedicated password manager](https://github.com/linuxcsuf/linuxcsuf/wiki/Password-basics#password-management-software).
+Chromium also requests to remember usernames and passwords of websites for you. You can even synchronize your passwords across devices with Chrome Sync. However, it's probably better to use a [dedicated password manager](https://github.com/linuxcsuf/linuxcsuf/wiki/Password-basics#password-management-software). ([Screenshot](img/chrome_md_settings_passwords.png))
 
 ## Incognito
 
