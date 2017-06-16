@@ -34,7 +34,7 @@ Each browser can be run with additional options specified in a command line. To 
     - (installed per-user): `%LocalAppData%\Vivaldi\Application\vivaldi.exe` 
     - (installed for all users): `%ProgramFiles%\Vivaldi\Application\vivaldi.exe` 
 
-The full list of command-line switches is [maintained by Peter Beverloo](http://peter.sh/experiments/chromium-command-line-switches/).
+The full list of command-line switches is maintained by Peter Beverloo [here](http://peter.sh/experiments/chromium-command-line-switches/).
 
 # Profiles
 
@@ -113,7 +113,7 @@ There are also themes, games, and apps available, but Google is phasing out the 
 
 Finally, ChromeOS (and the open-source ChromiumOS) has limited support for running Android apps. The feature is [gradually rolling out to Chromebooks](https://www.chromium.org/chromium-os/chrome-os-systems-supporting-android-apps), and each Android app runs in a resizable window.
 
-# Privacy
+# Settings and privacy
 
 Even without extensions, Chromium has a decent set of privacy controls. However, these settings and their documentation mainly apply to desktop and ChromeOS users. Although these settings do not necessarily exclude mobile devices, *it may be best to avoid using Chrome on Android and iOS if you are concerned about privacy*. Other browsers, such as Vivaldi, may have different settings for the following sections.
 
@@ -127,32 +127,93 @@ Because Chrome Sync depends on a Google account, it can be difficult to sign in 
 
 ## Search engine
 
+![Material design settings page for search engines](img/chrome_md_settings_searchengines.png)
+
 The default search engine in Chrome and Chromium is, of course, Google. Other built-in search engines include Bing, Yahoo, AOL, and Ask.com. Changing the default search engine will impact searches and search suggestions in the Omnibox, URL suggestions in the Omnibox and `chrome://settings` page, and the appearance of the New Tab page.
 
-As long as you aren't on a mobile device, you can set any search engine you want by navigating to `chrome://settings/searchEngines`, filling out the input fields under *Other search engines*, and clicking the **Make default** button. [Here is a screenshot](img/chromium_search_engine.png).
+If you're on a desktop browser, you can add any search engine you want by navigating to `chrome://settings/searchEngines`, clicking the **Add** button next to *Other search engines*, and filling out the input fields. To make that search engine the default, click the three-dot button to the right of the saved search engine, and click **Make default**.
 
 ## Content settings
 
-The [content settings page](img/chromium_new_settings_content.png) (`chrome://settings/content`) makes it possible to block or allow cookies, images, JavaScript, and other APIs on a site-by-site basis\*. Each content setting has a global default action, and exceptions can be made for individual sites and wildcard patterns (e.g. `*.google.com`). Here are the most important content settings:
+![Material design content settings page](img/chrome_md_settings_content.png)
 
-- *Cookies*: You can choose to accept or block cookies, or clear cookies when Chromium exits. The "All cookies and site data" submenu allows you to view and remove individual cookies and local data storage (used by JavaScript). There is also a separate check box setting which allows you to block third-party sites from reading and setting cookies; we strongly recommend enabling this setting since doing so greatly limits the extent to which advertisers and data brokers can link your different browsing sessions.
-- *Images*: You can choose whether to load or block image formats (like JPEG and PNG). This won't necessarily prevent images from being transferred in HTTP or XHR responses, nor will it block the website's favicon.
-- *JavaScript*: You can choose whether to load or block JavaScript content. This won't necessarily prevent scripts from being transferred in the HTTP response. Chromium will process `<noscript>` tags when JavaScript is disabled.
-- *Flash*: You can choose whether to load or block all Shockwave Flash content, have Chromium prompt you for each website that uses Flash, or load only "important" Flash content. The specific options seem to vary between different platforms and Chromium builds, and in any case the *Adobe Flash Player* PPAPI plugin (mentioned earlier) is required in order to use Flash. Before Chromium 55, this permission controlled all plugin content.
-- *Pop-ups*: You can choose whether to allow or block "pop-ups", which are dialog-like browser windows created by JavaScript or Flash content. Although pop-ups have legitimate uses, they have been far too often abused by malicious advertising scripts and the like. Keep this setting at "Do not allow any site to show pop-ups" except when you absolutely must enable pop-ups.
-- *Location*: You can choose whether to allow or block scripts from using the Geolocation API, or have Chromium prompt you for each website that requests your precise location. If you are already blocking JavaScript, you probably won't have to worry about this setting. Note that even without the Geolocation API, websites can still use your public IP address to query services for your approximate location.
-- *Notifications*: You can choose whether to allow or block scripts from using the Notifications API, or have Chromium prompt you for each website that asks to send notifications. If you are already blocking JavaScript, you probably won't have to worry about this setting.
-- *Microphone*: You can choose whether to block scripts from using your computer's microphone, or have Chromium prompt you for each website that asks to use the microphone. If you are already blocking JavaScript, you probably won't have to worry about this setting. There is also a drop-down menu you can use to select an audio input device.
-- *Camera*: You can choose whether to block scripts from using your computer's webcam, or have Chromium prompt you for each website that asks to use the camera. If you are already blocking JavaScript, you probably won't have to worry about this setting. There is also a drop-down menu you can use to select a webcam device.
-- *PDF Documents*: This is a simple check box toggle. If checked, PDF files will be downloaded and opened in your computer's default PDF viewer. If unchecked, PDF files will be loaded in a browser tab using the built-in *PDF Viewer* plugin.
+The content settings page (`chrome://settings/content`) makes it possible to block or allow cookies, images, JavaScript, and other APIs on a site-by-site basis\*. Each content setting has a global default action, and exceptions can be made for individual sites and wildcard patterns (e.g. `*.google.com`). Below are the most important content settings, accompanied with screenshots:
 
 &nbsp;
 
 \* Although Chrome for Android has several of these settings, it is less flexible about how you can block or allow individual sites. However, if you are signed in with your Google account, any settings synced from desktop Chrome override the Android settings (TODO: needs verification).
 
+### Cookies
+
+![Material design settings page for Cookies](img/chrome_md_settings_content_cookies.png)
+
+You can choose to accept or block cookies, or clear cookies when Chromium exits. The "All cookies and site data" section allows you to view and remove individual cookies and local data storage (used by JavaScript). There is also an option to block third-party sites from reading and setting cookies; we strongly recommend enabling this setting since doing so greatly limits the extent to which advertisers and data brokers can link your different browsing sessions.
+
+### Location
+
+![Material design settings page for Location](img/chrome_md_settings_content_location.png)
+
+You can choose whether to block scripts from using the Geolocation API, or have Chromium prompt you for each website that requests your precise location. (A third option to always allow location access is present in Chromium 58 and earlier.) If you are already blocking JavaScript, you probably won't have to worry about this setting. Note that even without the Geolocation API, websites can still use your public IP address to query services for your approximate location.
+
+### Camera
+
+![Material design settings page for Camera](img/chrome_md_settings_content_camera.png)
+
+You can choose whether to block scripts from using your computer's webcam, or have Chromium prompt you for each website that asks to use the camera. If you are already blocking JavaScript, you probably won't have to worry about this setting. (A drop-down menu for selecting a webcam device is present in Chromium 58 and earlier.)
+
+### Microphone
+
+![Material design settings page for Microphone](img/chrome_md_settings_content_microphone.png)
+
+You can choose whether to block scripts from using your computer's microphone, or have Chromium prompt you for each website that asks to use the microphone. If you are already blocking JavaScript, you probably won't have to worry about this setting. (A drop-down menu for selecting an audio input device is present in Chromium 58 and earlier.)
+
+### Notifications
+
+![Material design settings page for Notifications](img/chrome_md_settings_content_notifications.png)
+
+You can choose whether to block scripts from using the Notifications API, or have Chromium prompt you for each website that asks to send notifications. (A third option to always allow notifications is present in Chromium 58 and earlier.) If you are already blocking JavaScript, you probably won't have to worry about this setting.
+
+### JavaScript
+
+![Material design settings page for JavaScript](img/chrome_md_settings_content_javascript.png)
+
+You can choose whether to load or block JavaScript content. This won't necessarily prevent scripts from being transferred in the HTTP response. Chromium will process `<noscript>` tags when JavaScript is disabled.
+
+### Flash
+
+![Material design settings page for Flash](img/chrome_md_settings_content_flash.png)
+
+You can choose whether to load or block all Shockwave Flash content, have Chromium prompt you for each website that uses Flash, or load only "important" Flash content. The specific options seem to vary between different platforms and Chromium builds, and in any case the *Adobe Flash Player* PPAPI plugin (mentioned earlier) is required in order to use Flash. Before Chromium 55, this permission controlled all plugin content.
+
+### Images
+
+![Material design settings page for Images](img/chrome_md_settings_content_images.png)
+
+You can choose whether to load or block image file formats (like JPEG and PNG). This won't necessarily prevent images from being transferred in HTTP or XHR responses, nor will it block the website's favicon.
+
+### Popups
+
+![Material design settings page for Popups](img/chrome_md_settings_content_popups.png)
+
+You can choose whether to allow or block "pop-ups", which are dialog-like browser windows created by JavaScript or Flash content. Although pop-ups have legitimate uses, they have been far too often abused by malicious advertising scripts and the like. Keep this setting at "Do not allow any site to show pop-ups" except when you absolutely must enable pop-ups.
+
+### PDF documents
+
+![Material design settings page for PDF documents](img/chrome_md_settings_content_pdfdocuments.png)
+
+This is a simple switch (or check box) toggle. If switched on (checked), PDF files will be downloaded and opened in your computer's default PDF viewer. If switched off (unchecked), PDF files will be loaded in a browser tab using the built-in *PDF Viewer* plugin.
+
+### Protected Content
+
+![Material design settings page for Protected Content](img/chrome_md_settings_content_protectedcontent.png)
+
+This is a simple switch (or check box) toggle to enable or disable the *Widevine* plugin, which is used to play some DRM-protected media in the browser.
+
 ## Services and "Do Not Track"
 
-The main settings page (`chrome://settings`) has additional privacy controls, though you may have to toggle the [*Advanced* dropdown](img/chromium_new_settings_advanced.png) to see them. These additional settings control the "Do Not Track" header and some information that Chromium sends to Google and other services:
+![Material design settings page](img/chrome_md_settings_services.png)
+
+The main settings page (`chrome://settings`) has additional privacy controls located directly underneath the *Advanced* dropdown. (In Chromium 58 and earlier, click the ["Show advanced settings..."](img/chrome_old_settings_advanced.png) link.) These additional settings control the "Do Not Track" header and some information that Chromium sends to Google and other services:
 
 - *Use a web service to help resolve navigation errors*
   - This setting allows Chromium to detect problems when you cannot reach a webpage. In most cases, the URL (minus any GET parameters) is sent to Google in order to provide helpful information.
@@ -185,7 +246,11 @@ For more detailed information, see [this whitepaper](https://www.google.com/intl
 
 ## Passwords and forms
 
+![Material design settings page for Autofill](img/chrome_md_settings_autofill.png)
+
 Chromium has Autofill enabled by default, which remembers certain types of form fields such as your name, email and street addresses, phone numbers, and credit card numbers. [Autofill can leak your information](https://github.com/anttiviljami/browser-autofill-phishing), so disable it if you can.
+
+![Material design settings page for passwords](img/chrome_md_settings_passwords.png)
 
 Chromium also requests to remember usernames and passwords of websites for you. You can even synchronize your passwords across devices with Chrome Sync. However, it's probably better to use a [dedicated password manager](https://github.com/linuxcsuf/linuxcsuf/wiki/Password-basics#password-management-software).
 
