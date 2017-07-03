@@ -58,3 +58,9 @@ If you don't already have a Linux distribution downloaded, this is a good time t
    1. **Click** the folder-and-arrow icon, then find the .iso file you downloaded.
    2. **Click** _Open_, then **click** _Start_.
 4. Follow the standard instructions for using/installing your distro.
+
+## Tips and tricks
+
+Would you like to wrangle virtual machines to make them work for you?
+Check out the [Virtual machine advice](Virtual-machine-advice) page.
+

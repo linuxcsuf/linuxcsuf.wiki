@@ -11,6 +11,7 @@ Informational guides:
 * [Slackware](https://github.com/linuxcsuf/linuxcsuf/wiki/Slackware)
 * [Useful resources](https://github.com/linuxcsuf/linuxcsuf/wiki/Useful-resources)
 * [Vim guide](https://github.com/linuxcsuf/linuxcsuf/wiki/Vim-guide)
+* [Virtual machine advice](https://github.com/linuxcsuf/linuxcsuf/wiki/Virtual-machine-advice)
 
 HOWTOs:
 
