@@ -1,5 +1,3 @@
-# Virtual machine advice
-
 There are some tips and tricks that you learn from experience.  This
 is a generic compilation of some advice learned from using Oracle
 VirtualBox, libvirt, qemu-kvm, VMware Workstation, VMware ESXi, and
