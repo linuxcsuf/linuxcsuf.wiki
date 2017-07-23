@@ -60,6 +60,8 @@ Frequently, good chunks of this documentation applies to other distros.
 	  success of Linux.  If it is a prophecy, it has yet to be fully
 	  realized.  However, it is an interesting dive into history and the
 	  open source mindset.
+* Paul Sheer. [*Rute User's Tutorial and Exposition*](https://rlworkman.net/howtos/rute/)
+    * Good all-around tutorial.
 * Siever, Figgens, &amp; Love. *Linux in a Nutshell* (O'Reilly Media)
 	* Good all-around reference.
 
