@@ -38,6 +38,7 @@ begin to take steps to oust it.
 | Name-brand headphones | Flat-response studio monitors |
 | The Rolling Stones (or any overplayed rock music) | Rush, Yes, Meat Loaf, Triumph |
 | Techno-pop | Daft Punk, Infected Mushroom, Mike Oldfield |
+| [DRM][], EME | Stack of paper bound together between cardboard slabs (i.e. a book) |
 | [Oneitis][] | Casual dating |
 | Processed food | Greens and protein |
 | Lists of harmful things | Cat pictures |
@@ -46,6 +47,7 @@ begin to take steps to oust it.
 [systemd]: http://without-systemd.org/wiki/index.php/Main_Page
 [slack_init]: http://www.slackware.com/config/init.php
 [postmarketOS]: https://ollieparanoid.github.io/post/postmarketOS/
+[DRM]: https://www.eff.org/deeplinks/2017/10/drms-dead-canary-how-we-just-lost-web-what-we-learned-it-and-what-we-need-do-next
 [Oneitis]: http://www.doctornerdlove.com/oneitis/
 
 See also:
