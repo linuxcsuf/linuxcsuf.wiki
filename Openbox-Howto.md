@@ -233,7 +233,7 @@ I have also added menu options to `menu.xml` to stop and restart
 
 ## Power management
 
-I am reusing [my slacklock script][] from my [Window Maker Howto][].
+I am reusing [my slacklock script][] from my [Window-Maker-Howto][].
 
 I then added the following items to `menu.xml`.  (Notice the
 `<prompt>` elements, which make a confirmation dialog display.)
