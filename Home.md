@@ -21,6 +21,7 @@ HOWTOs:
 * How to [Rescue boot](https://github.com/linuxcsuf/linuxcsuf/wiki/Rescue-boot)
 * How to set up the [ZNC](https://github.com/linuxcsuf/linuxcsuf/wiki/ZNC) bouncer for IRC
 * Kyle's [Window Maker Howto](https://github.com/linuxcsuf/linuxcsuf/wiki/Window-Maker-Howto)
+* Kyle's [Openbox Howto](https://github.com/linuxcsuf/linuxcsuf/wiki/Openbox-Howto)
 
 Computing basics series:
 
