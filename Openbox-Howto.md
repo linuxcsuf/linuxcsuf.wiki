@@ -7,6 +7,8 @@ Just use `tint2`, a panel program that also has sane defaults.
 
 This article is intended as an addon to my [Window-Maker-Howto][].
 
+[Screenshot](img/landru-2017-12-31.png)
+
 [Window-Maker-Howto]: https://github.com/linuxcsuf/linuxcsuf/wiki/Window-Maker-Howto
 [my rc.xml]: https://github.com/KlipperKyle/dotfiles/blob/master/openbox/rc.xml
 [my menu.xml]: https://github.com/KlipperKyle/dotfiles/blob/master/openbox/menu.xml
@@ -174,7 +176,7 @@ Keybindings can be modified by changing the contents of the
 `<keyboard>` element.  See [Help:Bindings#Key_bindings][]
 and [Help:Actions][] on the Openbox wiki for instructions on how to
 manually customize keybindings.  In particular, I find the
-`GrowToFill` and `MoveToEdge` commands are really useful.
+`GrowToFill` and `DirectionalCycleWindows` commands are really useful.
 
 Remapping the mouse bindings requires a manual edit of `rc.xml`.
 Openbox has sane defaults, but if you really want to customize the
