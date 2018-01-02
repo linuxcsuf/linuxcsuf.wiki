@@ -1,5 +1,5 @@
-Openbox is a lightweight stacking window manager.  As far as window
-managers are concerned, Openbox is *very* flexible.
+[Openbox][] is a lightweight stacking window manager.  As far as
+window managers are concerned, Openbox is *very* flexible.
 
 Unlike most other barebones window managers, Openbox actually has sane
 defaults, except for the fact that there is no panel.  No problem!
@@ -9,6 +9,7 @@ This article is intended as an addon to my [Window-Maker-Howto][].
 
 [Screenshot](img/landru-2017-12-31.png)
 
+[Openbox]: http://openbox.org/
 [Window-Maker-Howto]: https://github.com/linuxcsuf/linuxcsuf/wiki/Window-Maker-Howto
 [my rc.xml]: https://github.com/KlipperKyle/dotfiles/blob/master/openbox/rc.xml
 [my menu.xml]: https://github.com/KlipperKyle/dotfiles/blob/master/openbox/menu.xml

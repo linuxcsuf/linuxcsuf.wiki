@@ -1,10 +1,11 @@
 Desktop environments are nice, but sometimes you don't need all the bells and
 whistles.  It's possible to piece together your own desktop environment.
 
-Window Maker is a clone of the NeXTSTEP user interface.  It is a stacking
-window manager that features a dock of application tiles.  All windows of a
-single application are grouped into one application tile.  This way, all the
-windows of an application can be shown/hidden together.
+[Window Maker][] is a clone of the NeXTSTEP user interface.  It is a
+stacking window manager that features a dock of application tiles.
+All windows of a single application are grouped into one application
+tile.  This way, all the windows of an application can be shown/hidden
+together.
 
 In addition to regular applications, there are dockapps.  A dockapp is a
 widget that displays its output directly in its application tile.  Dockapps
@@ -17,6 +18,8 @@ elements are also in Mac OS X.  The big difference is that Window Maker is
 released under GPL and looks far more 90s-like.
 
 [Screenshot](img/landru-2016-12-25.png)
+
+[Window Maker]: http://windowmaker.org/
 
 ## Platform
 
