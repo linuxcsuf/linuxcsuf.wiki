@@ -132,4 +132,11 @@ When you are done, you can close the LUKS container.
 
 Source: `README_CRYPT.TXT` from the Slackware 14.2 DVD.
 
+## See also
+
+- [Steve Litt - How Linux Boots][litt1] - Everything that happens
+  between POST and a login screen
+
+[litt1]: http://troubleshooters.com/linux/diy/howboot.htm
+
 <!-- vi: set tw=78 et sw=4 ts=4 : -->
