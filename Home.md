@@ -44,3 +44,4 @@ Welcome to the linuxcsuf wiki!
 ## Personal websites of members
 
 * Kyle Terrien (klipkyle): <https://klipkyle.gitlab.io/> - Home of many interesting things
+* James Hofstra: <https://jameshofstra.com>
