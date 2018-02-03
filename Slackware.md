@@ -361,3 +361,36 @@ Some things that require more research:
   plugins](https://slackbuilds.org/result/?search=gst0) that may add codec
   support to other applications.
 * `xine` doesn't always play "ugly" codecs
+
+## More information
+
+Wow!  You have read this far.  You must be interested!
+
+### Official resources
+
+* [Slackware.com](http://www.slackware.com/) - The official website
+* [Slackware Documentation Project](https://docs.slackware.com/) - a
+  wiki of howtos and tutorials.
+* [LinuxQuestions.org forum](https://www.linuxquestions.org/questions/forumdisplay.php?forumid=14) -
+  The officially endorsed forum for Slackware questions.  The entire
+  LinuxQuestions.org forum has a Slackware bias.
+* [Slackware Linux Essentials](http://www.slackbook.org/) - a
+  (slightly dated) book about Slackware.  It is included on the
+  Slackware DVD.
+
+### Unofficial resources
+
+* [LinuxQuestions Slackware FAQ](http://wiki.linuxquestions.org/wiki/Slackware-FAQ)
+* [SlackBuilds.org](https://slackbuilds.org/) - Build scripts for
+  building packages above and beyond what is in the Slackware
+  distribution.
+* [AlienBob's Blog](https://alien.slackbook.org/blog/)
+* [AlienBob's package repository](http://www.slackware.com/~alien/)
+* [The old SlackWiki](https://slackwiki.com/Main_Page)
+
+### Editorial, news, and blog coverage
+
+* [Package and dependency management shouldn't put you off Slackware](https://docs.slackware.com/slackware:package_and_dependency_management_shouldn_t_put_you_off_slackware) -
+  Ruari's thoughts
+* [Making the Case for Slackware in 2018](https://hackaday.com/2018/01/30/making-the-case-for-slackware-in-2018/) -
+  Hackaday
