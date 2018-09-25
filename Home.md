@@ -23,6 +23,7 @@ Welcome to the linuxcsuf wiki!
 * Kyle's [Window Maker Howto](https://github.com/linuxcsuf/linuxcsuf/wiki/Window-Maker-Howto)
 * Kyle's [Openbox Howto](https://github.com/linuxcsuf/linuxcsuf/wiki/Openbox-Howto)
 * Kyle's [dwm Howto](https://github.com/linuxcsuf/linuxcsuf/wiki/Dwm-Howto)
+* Kevin's [LUKS recovery Howto](https://github.com/linuxcsuf/linuxcsuf/wiki/Forgotten-LUKS-passphrase%3F)
 
 ## Computing basics series
 
