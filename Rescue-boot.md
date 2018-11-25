@@ -132,6 +132,27 @@ When you are done, you can close the LUKS container.
 
 Source: `README_CRYPT.TXT` from the Slackware 14.2 DVD.
 
+## SELinux and file context labels
+
+If your target system uses SELinux (e.g. RHEL or CentOS) and you boot
+with a non-SELinux-aware configuration (e.g. `init=/bin/sh` or a live
+rescue CD), then you will need to trigger a relabeling process.
+Otherwise, SELinux will prevent the system from performing basic tasks
+with files that you touched during your rescue session.
+
+To trigger a system-wide relabel of all files: before rebooting,
+create a `.autorelabel` file in the root directory of the root
+partition of the target system.
+
+	# touch .autorelabel
+
+Then, reboot.
+
+When booting the target system, the screen will go black for some time
+while the relabeling process runs.  This process can take a while
+depending on how many files are in the file system.  Then, the target
+system will reboot and boot normally.
+
 ## See also
 
 - [Steve Litt - How Linux Boots][litt1] - Everything that happens
