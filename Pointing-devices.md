@@ -1,5 +1,5 @@
-Here is information about how to setup particularly troublesome pointing
-devices.
+Here is information about how to setup less conventional pointing devices,
+e.g. trackballs, trackpads, and (maybe someday) joysticks.
 
 ## Generic trackpad
 
