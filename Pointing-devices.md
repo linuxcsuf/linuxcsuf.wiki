@@ -5,9 +5,42 @@ devices.
 
 TODO
 
+## Logitech MX Ergo
+
+Description: gray thumb ball with three horizontal configurations, connected
+to the host with a Logitech Unifying receiver.
+
+Works out of the box.
+
+If you need to pair a device with a Unifying receiver, then look no further
+than `ltunify`.
+
+<https://lekensteyn.nl/logitech-unifying.html>
+
+Solaar is a GUI for configuring a Unifying receiver:
+
+<https://github.com/pwr/Solaar>
+
+Lastly, if you need to update your Unifying receiver (e.g. to patch it against
+MouseJack), consult
+[ArchWiki](https://wiki.archlinux.org/index.php/Logitech_Unifying_Receiver).
+
+Cleaning notes: the ball rests on three plastic nubs, which unfortunately
+become lint traps.  Fortunately, the ball pops right out of its socket.  There
+is a hole below the ball that is large enough for a pencil to be inserted.
+
+Insert a pencil into the hole (don't use a metal object because that scratches
+the ball) and push firmly until the ball pops out.  Use warm water to clean
+the surface of the ball, and wipe any debris from the three nubs.  Some people
+use ammonia or rubbing alcohol on the ball; this is generally not good because
+those substances break down oils that lubricate the ball.  The ball uses the
+oils from your skin to lubricate itself.
+
+Who uses this?  Kyle
+
 ## Logitech M750
 
-Description: blue thumb ball with wireless Logitech "Unifying" receiver
+Description: blue thumb ball with wireless Logitech Unifying receiver
 
 This works out of the box once paired with the Unifying receiver.  Logitech's
 Unifying receiver allows you to pair multiple Logitech peripherals with one
@@ -18,11 +51,10 @@ need to pair it using a Windows box.
 
 <http://forums.logitech.com/t5/Mice-and-Pointing-Devices/M570-and-Linux/td-p/545324>
 
-Solaar claims to provide management for the Unifying receiver under Linux:
+See Logitech MX Ergo for information on how to pair the device with the
+Unifying receiver.
 
-<https://github.com/pwr/Solaar>
-
-Cleaning notes: see Logitech TrackMan Wheel
+Cleaning notes: see Logitech MX Ergo
 
 ## Logitech Marble Mouse
 
@@ -159,7 +191,7 @@ libinput, then use evdev.
 		Option "Emulate3Buttons" "true"
 	EndSection
 
-Cleaning notes: see Logitech TrackMan Wheel
+Cleaning notes: see Logitech MX Ergo
 
 Who uses this?  Kyle
 
@@ -172,14 +204,6 @@ Logitech does not make it anymore.  This is a collector's item now.  If you
 see one that is discarded, pick it up.  (Sometimes people don't know what they
 have.)
 
-Cleaning notes: the ball rests on three plastic nubs, which unfortunately
-become lint traps.  Fortunately, the ball pops right out of its socket.  There
-is a hole below the ball that is large enough for a pen to be inserted.
-
-Insert a pen into the hole (don't use metal because that scratches the ball)
-and push firmly until the ball pops out.  Use warm water to clean the surface
-of the ball, and wipe any debris from the three nubs.  Some people use ammonia
-or rubbing alcohol on the ball; this is generally not good because those
-substances break down oils that lubricate the ball.
+Cleaning notes: see Logitech MX Ergo
 
 Who uses this?  Kyle (owns several)
